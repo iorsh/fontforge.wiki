@@ -26,3 +26,10 @@
     * Either bring bar to the clicked position
     * Or jump up/down in a page-up / page-down manner
 * Doesn't directly respond to up/down arrow or page up/down - the selection changes and causes thumb reposition
+
+# FontView instances
+* Main font view: `FontView_Create()`
+* Kerning format for new subtable: `KFFontViewInits()`
+![image](https://github.com/iorsh/fontforge/assets/3698866/ce1e80e2-146c-46f1-acec-dd509c962e9d)
+* Glyph Set by Selection: `GlyphSetFromSelection()'
+![image](https://github.com/iorsh/fontforge/assets/3698866/5ec19ddb-d2e7-47a7-b83d-1ec51baf76a0)
