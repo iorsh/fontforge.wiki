@@ -25,3 +25,4 @@
 * Responds to clicking the trough above or below the bar - response differs across systems
     * Either bring bar to the clicked position
     * Or jump up/down in a page-up / page-down manner
+* Doesn't directly respond to up/down arrow or page up/down - the selection changes and causes thumb reposition
