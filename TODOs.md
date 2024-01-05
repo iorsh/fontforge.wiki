@@ -7,6 +7,7 @@
 * Migrate to C++ all menu items not related to legacy font structures:
     * File -> New / Open / Recent / Close / Quit
     * Tools (?)
+    * View -> * cell window (?)
     * Window -> list of open windows
     * Help -> all items
 
