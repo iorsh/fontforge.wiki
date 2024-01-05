@@ -4,6 +4,11 @@
 * Properly install icons as GTK resources
 * Horizontal menubar doesn't collapse when resizing window, restricts shrinking
 * Glyph selectors lose all menus (top bar and popup). Maybe restore just the navigational?
+* Migrate to C++ all menu items not related to legacy font structures:
+    * File -> New / Open / Recent / Close / Quit
+    * Tools (?)
+    * Window -> list of open windows
+    * Help -> all items
 
 # Prospective features
 * Preview in Open Dialog
