@@ -23,3 +23,39 @@
 ![image](https://github.com/iorsh/fontforge/assets/3698866/ce1e80e2-146c-46f1-acec-dd509c962e9d)
 * Glyph Set by Selection: `GlyphSetFromSelection()`
 ![image](https://github.com/iorsh/fontforge/assets/3698866/5ec19ddb-d2e7-47a7-b83d-1ec51baf76a0)
+
+# FontView menus
+* File
+    * Recent (generated)
+    * Script Menu (generated)
+* Edit
+    * Select
+        * Select by color (special icons)
+    * Copy From
+* Element
+    * Other info
+        * Show Dependent
+        * Set color (same as above)
+    * Validation
+    * Style
+    * Transformations
+    * Overlap
+    * Simplify
+    * Round
+    * Build
+* Tools (generated)
+* ✅ Hints
+    * ✅ Histogram
+* Encode
+    * Reencode (radio)
+    * Force encoding (radio, same as above)
+* View (radio cell window, radio px outline)
+    * Layers (auto?)
+    * Combinations
+        * Anchored pairs
+    * Label Glyph By (radio)
+* Metrics
+* CID
+* MM
+* Window (+generated)
+* Help
