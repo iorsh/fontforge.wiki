@@ -10,6 +10,8 @@
     * View -> * cell window (?)
     * Window -> list of open windows
     * Help -> all items
+* Menu accelerators
+* Only the new font window
 
 # Prospective features
 * Preview in Open Dialog
