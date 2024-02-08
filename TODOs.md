@@ -14,3 +14,6 @@
 # Prospective features
 * Preview in Open Dialog
 * Embed search in Font View
+
+# Technical debt
+* Remove `encodingtypes`
