@@ -1,9 +1,10 @@
-# DrawingArea scroller
-* Responds to mouse scroll over scrollbar 
-* Responds to mouse scroll over drawing area
-* Ignores up/down arrows (scrollbar doesn't get focus)
-* Responds to dragging the bar with mouse
+# DrawingArea scroller requirements
+* Respond to mouse scroll over scrollbar - 1 row at a time
+* Respond to mouse scroll over drawing area - 1 row at a time
+* Respond to up/down scrollbar buttons click - 1 row at a time
+* Up/down arrows change selection, scrollbar may move accordingly (jumps 2 rows)
+* Respond to dragging the bar with mouse
 * Responds to clicking the trough above or below the bar - response differs across systems
     * Either bring bar to the clicked position
     * Or jump up/down in a page-up / page-down manner
-* Doesn't directly respond to up/down arrow or page up/down - the selection changes and causes thumb reposition
+* Respond to page-up / page-down key - 1 screen at a time
