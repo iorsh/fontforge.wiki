@@ -49,8 +49,8 @@
 * Encode
     * Reencode (radio)
     * Force encoding (radio, same as above)
-* View (radio cell window, radio px outline)
-    * Layers (auto?)
+* View (radio cell window, radio px outline, bitmaps[auto])
+    * Layers (auto)
     * Combinations
         * Anchored pairs
     * Label Glyph By (radio)
