@@ -53,7 +53,7 @@
     * ✅ Layers (auto)
     * ✅ Combinations
         * Anchored pairs (auto)
-    * Label Glyph By (radio)
+    * ✅ Label Glyph By (radio)
 * Metrics
 * CID
 * MM
