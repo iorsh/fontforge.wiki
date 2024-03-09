@@ -49,10 +49,10 @@
 * Encode
     * Reencode (radio)
     * Force encoding (radio, same as above)
-* View (radio cell window, radio px outline, bitmaps[auto])
-    * Layers (auto)
-    * Combinations
-        * Anchored pairs
+* ✅ View (radio cell window, radio px outline, bitmaps[auto])
+    * ✅ Layers (auto)
+    * ✅ Combinations
+        * Anchored pairs (auto)
     * Label Glyph By (radio)
 * Metrics
 * CID
