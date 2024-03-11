@@ -12,6 +12,8 @@
     * Help -> all items
 * Menu accelerators
 * Only the new font window
+* groupers map by group id + window id
+* update menu item blocks on fly
 
 # Prospective features
 * Preview in Open Dialog
