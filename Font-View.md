@@ -46,9 +46,9 @@
 * Tools (generated)
 * ✅ Hints
     * ✅ Histogram
-* Encode
-    * Reencode (radio)
-    * Force encoding (radio, same as above)
+* ✅ Encode
+    * ✅ Reencode (radio)
+    * ✅ Force encoding (radio, same as above)
 * ✅ View (radio cell window, radio px outline, bitmaps[auto])
     * ✅ Layers (auto)
     * ✅ Combinations
