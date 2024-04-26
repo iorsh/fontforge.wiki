@@ -14,6 +14,7 @@
 * Only the new font window
 * groupers map by group id + window id
 * update menu item blocks on fly
+* Custom menu shortcuts not supported
 
 # Prospective features
 * Preview in Open Dialog
