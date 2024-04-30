@@ -13,7 +13,7 @@
 * Menu accelerators
 * Only the new font window
 * groupers map by group id + window id
-* update menu item blocks on fly
+* update menu item blocks on fly - e.g. when bitmap strokes are added/removed
 * Custom menu shortcuts not supported
 
 # Prospective features
