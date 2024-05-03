@@ -32,18 +32,18 @@
     * Select
         * Select by color (special icons)
     * Copy From
-* Element
-    * Other info
+* ✅ Element
+    * ✅ Other info
         * Show Dependent
         * Set color (same as above)
-    * Validation
-    * Style
+    * ✅ Validation
+    * ✅ Style
     * Transformations
     * Overlap
     * Simplify
     * Round
     * Build
-* Tools (generated)
+* ✅ Tools (generated)
 * ✅ Hints
     * ✅ Histogram
 * ✅ Encode
