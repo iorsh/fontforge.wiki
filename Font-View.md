@@ -34,15 +34,15 @@
     * Copy From
 * ✅ Element
     * ✅ Other info
-        * Show Dependent
-        * Set color (same as above)
+        * ✅ Show Dependent
+        * ✅ Set color (same as above)
     * ✅ Validation
     * ✅ Style
-    * Transformations
-    * Overlap
-    * Simplify
-    * Round
-    * Build
+    * ✅ Transformations
+    * ✅ Overlap
+    * ✅ Simplify
+    * ✅ Round
+    * ✅ Build
 * ✅ Tools (generated)
 * ✅ Hints
     * ✅ Histogram
