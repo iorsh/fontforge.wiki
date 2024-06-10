@@ -28,10 +28,10 @@
 * File
     * Recent (generated)
     * Script Menu (generated)
-* Edit
-    * Select
-        * Select by color (special icons)
-    * Copy From
+* ✅ Edit
+    * ✅ Select
+        * ✅ Select by color (special icons)
+    * ✅ Copy From
 * ✅ Element
     * ✅ Other info
         * ✅ Show Dependent
@@ -54,7 +54,7 @@
     * ✅ Combinations
         * ✅ Anchored pairs (auto)
     * ✅ Label Glyph By (radio)
-* Metrics
+* ✅ Metrics
 * CID
 * MM
 * Window (+generated)
