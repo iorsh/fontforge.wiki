@@ -26,6 +26,7 @@
 
 # FontView menus
 * File
+    * Hangul
     * Recent (generated)
     * Script Menu (generated)
 * ✅ Edit
