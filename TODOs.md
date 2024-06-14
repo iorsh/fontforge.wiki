@@ -1,6 +1,6 @@
 # Functional Debt
 * Use ideas from `gnome-terminal` to implement grid-driven window resize in Font View
-* Scroll not consistent
+* ✅ Scroll not consistent
 * Properly install icons as GTK resources
 * Horizontal menubar doesn't collapse when resizing window, restricts shrinking
 * Glyph selectors lose all menus (top bar and popup). Maybe restore just the navigational?
@@ -10,8 +10,8 @@
     * View -> * cell window (?)
     * Window -> list of open windows
     * Help -> all items
-* Menu accelerators
-* Only the new font window
+* ✅ Menu accelerators
+* ✅ Only the new font window
 * groupers map by group id + window id
 * update menu item blocks on fly - e.g. when bitmap strokes are added/removed
 * Custom menu shortcuts not supported
