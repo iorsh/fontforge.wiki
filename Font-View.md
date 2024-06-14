@@ -25,7 +25,7 @@
 ![image](https://github.com/iorsh/fontforge/assets/3698866/5ec19ddb-d2e7-47a7-b83d-1ec51baf76a0)
 
 # FontView menus
-* File
+* ✅ File
     * Hangul
     * Recent (generated)
     * Script Menu (generated)
