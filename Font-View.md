@@ -26,9 +26,9 @@
 
 # FontView menus
 * ✅ File
-    * Hangul
-    * Recent (generated)
-    * Script Menu (generated)
+    * ✅ Hangul
+    * ✅ Recent (generated)
+    * ✅ Script Menu (generated)
 * ✅ Edit
     * ✅ Select
         * ✅ Select by color (special icons)
