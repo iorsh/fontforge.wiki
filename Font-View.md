@@ -58,5 +58,5 @@
 * ✅ Metrics
 * CID
 * MM
-* Window (+generated)
+* ✅ Window (+generated)
 * Help
