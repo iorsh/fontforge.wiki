@@ -57,6 +57,6 @@
     * ✅ Label Glyph By (radio)
 * ✅ Metrics
 * CID
-* MM
+* ✅ MM
 * ✅ Window (+generated)
 * Help
