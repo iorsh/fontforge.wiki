@@ -1,10 +1,10 @@
 # Functional Debt
-* Use ideas from `gnome-terminal` to implement grid-driven window resize in Font View
+* ❎ Use ideas from `gnome-terminal` to implement grid-driven window resize in Font View
 * ✅ Scroll not consistent
 * Properly install icons as GTK resources
-* Horizontal menubar doesn't collapse when resizing window, restricts shrinking
+* ❎ Horizontal menubar doesn't collapse when resizing window, restricts shrinking
 * Glyph selectors lose all menus (top bar and popup). Maybe restore just the navigational?
-* Migrate to C++ all menu items not related to legacy font structures:
+* ❎ Migrate to C++ all menu items not related to legacy font structures:
     * File -> New / Open / Recent / Close / Quit
     * Tools (?)
     * View -> * cell window (?)
@@ -14,8 +14,8 @@
 * ✅ Only the new font window
 * groupers map by group id + window id
 * ✅ update menu item blocks on fly - e.g. when bitmap strokes are added/removed
-* Custom menu shortcuts not supported
-* Character grid drawn with artifacts
+* ❎ Custom menu shortcuts not supported
+* ✅ Character grid drawn with artifacts
 
 # Prospective features
 * Preview in Open Dialog
