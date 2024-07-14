@@ -56,7 +56,7 @@
         * ✅ Anchored pairs (auto)
     * ✅ Label Glyph By (radio)
 * ✅ Metrics
-* CID
+* ✅ CID
 * ✅ MM
 * ✅ Window (+generated)
-* Help
+* ✅ Help
