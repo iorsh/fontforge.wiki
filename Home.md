@@ -8,3 +8,7 @@
 * Responds to clicking the trough above or below the bar - response differs across systems
     * Either bring bar to the clicked position
     * Or jump up/down in a page-up / page-down manner
+
+# Win reqs
+* /share/glib-2.0
+* /lib/gdk-pixbuf-2.0
