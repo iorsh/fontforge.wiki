@@ -22,7 +22,7 @@
 * Kerning format for new subtable: `KFFontViewInits()`
     * Bold font for "select glyph first / second"
     * Dialog navigation steals focus from drawing areas
-    * Format change (radio selector) should affect Min Kern field
+    * Numerical entry should be able to give double / int 
     * Contextual help?
 ![image](https://github.com/iorsh/fontforge/assets/3698866/ce1e80e2-146c-46f1-acec-dd509c962e9d)
 * Glyph Set by Selection: `GlyphSetFromSelection()`
