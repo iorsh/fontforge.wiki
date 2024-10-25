@@ -23,3 +23,4 @@
 
 # Technical debt
 * Remove `encodingtypes`
+* `class ff::widgets::NumericalEntry` should be differentiated for integer / float
