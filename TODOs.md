@@ -20,6 +20,7 @@
 # Prospective features
 * Preview in Open Dialog
 * Embed search in Font View
+* Contextual help for dialogs
 
 # Technical debt
 * Remove `encodingtypes`
