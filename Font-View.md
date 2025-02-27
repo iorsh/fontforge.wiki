@@ -1,5 +1,4 @@
 # Bugs
-* GTK dialogs don't dim parent window
 * Big select with mouse scrolled causes loss of accelerators
 * In Wayland window starts behind terminal (https://github.com/fontforge/fontforge/commit/8d8bca19b6ac9860ce77c2c11ca9aca6fb79cc40 didn't work)
 
