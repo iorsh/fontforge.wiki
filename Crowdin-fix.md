@@ -1,0 +1,14 @@
+Find specific messages ending with `\n` and dump them to file without enclosing double quotes and without trailing `\n`:
+```
+find . -type f | xargs grep -I LogError | grep -oP '(?<=_\(\").*(?=\\n\"\))' | uniq > lines.txt
+```
+
+Locate each message in the source code and strip the trailing `\n`:
+```
+cat lines.txt | xargs -I % find . -type f -name "*.c" -exec sed -i 's/\"%\\n\"/\"%\"/g' {} +
+```
+
+Locate each message in each of the tranlation files and strip the trailing `\n` both from it and from its translation
+```
+cat lines.txt | xargs -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/\"/;}' {} +
+```
