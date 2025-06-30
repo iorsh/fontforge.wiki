@@ -12,3 +12,8 @@ Locate each message in each of the tranlation files and strip the trailing `\n` 
 ```
 cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/\"/;}' {} +
 ```
+
+Find numeric CrowdIn id from message:
+```
+java -jar crowdin/crowdin-cli.jar string list -c .crowdin.yml --plain --croql='identifier contains "%"'
+```
