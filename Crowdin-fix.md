@@ -13,7 +13,22 @@ Locate each message in each of the tranlation files and strip the trailing `\n` 
 cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/\"/;}' {} +
 ```
 
-Find numeric CrowdIn id from message:
+Run script to find numeric Crowdin ids and update the `msgid` values. This is necessary, since just uploading modified `msgid`s would break the relations and just create a bunch of untranslated strings, with all the existing translations being lost. This script is *very* slow.
 ```
-java -jar crowdin/crowdin-cli.jar string list -c .crowdin.yml --plain --croql='identifier contains "%"'
+#!/bin/bash
+
+# Check if a file is provided as an argument
+if [ "$#" -ne 1 ]; then
+    echo "Usage: $0 <filename>"
+    exit 1
+fi
+
+# Read the file line by line
+while IFS= read -r line; do
+    crowdin_id=`java -jar build/4.8.0/crowdin-cli.jar string list -c .crowdin.yml --plain --croql="identifier contains \"$line\""`
+    echo $crowdin_id
+    java -jar build/4.8.0/crowdin-cli.jar string edit $crowdin_id -c .crowdin.yml --text="$line"
+done < "$1"
 ```
+
+Upload modified `.po` files to Crowdin - **this must be done after the update script has completed**
