@@ -10,7 +10,7 @@ cat lines.txt | xargs -d '\n' -I % find . -type f -name "*.c" -exec sed -i 's/\"
 
 Locate each message in each of the tranlation files and strip the trailing `\n` both from it and from its translation
 ```
-cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/\"/;}' {} +
+cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/⬤\"/;}' {} +
 ```
 
 Run script to find numeric Crowdin ids and update the `msgid` values. This is necessary, since just uploading modified `msgid`s would break the relations and just create a bunch of untranslated strings, with all the existing translations being lost. This script is *very* slow.
