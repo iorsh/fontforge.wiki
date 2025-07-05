@@ -8,7 +8,7 @@ Locate each message in the source code and strip the trailing `\n`:
 cat lines.txt | xargs -d '\n' -I % find . -type f -name "*.c" -exec sed -i 's/\"%\\n\"/\"%\"/g' {} +
 ```
 
-Locate each message in each of the tranlation files and strip the trailing `\n` both from it and from its translation
+Locate each message in each of the translation files and strip the trailing `\n` both from it and from its translation. Append `⬤` to the end of `msgstr` to trigger Crowdin update. Crowdin ignores whitespace differences, so when we just strip the newline from `msgstr`, this change is discarded. `⬤` is just a convenient character, which never occurs in the source or in the messages.
 ```
 cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/⬤\"/;}' {} +
 ```
@@ -32,3 +32,10 @@ done < "$1"
 ```
 
 Upload modified `.po` files to Crowdin - **this must be done after the update script has completed**
+
+Strip all the circles
+```
+find po -type f -name "*.po" -exec sed -i -e 's/⬤//g' {} +
+```
+
+Upload modified `.po` files to Crowdin again.
