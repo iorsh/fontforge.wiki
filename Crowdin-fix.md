@@ -3,6 +3,8 @@ Find specific messages ending with `\n` and dump them to file without enclosing 
 find . -type f | xargs grep -I LogError | grep -oP '(?<=_\(\").*(?=\\n\"\))' | uniq > lines.txt
 ```
 
+Remove lines with ampersands `&`, they are not supported, and will causes errors.
+
 Reformat messages to remove wrapping (add `--no-wrap` option inside `po/update.py`)
 ```
 cd build
