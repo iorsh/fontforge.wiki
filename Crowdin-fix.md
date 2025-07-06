@@ -42,11 +42,13 @@ while IFS= read -r line; do
 done < "$1"
 ```
 
-7. Upload modified `.po` files to Crowdin - **Make sure to check "Approve added translations**. This is necessary to override already approved translations, but unfortunately makes all translations approved.
+7. Go to Crowdin and make sure nothing is approved. Unapprove strings if necessary, the approval feature is rather useless for us.
 
-8. Strip all the circles
+8. Upload modified `.po` files to Crowdin.
+
+9. Strip all the circles
 ```
 find po -type f -name "*.po" -exec sed -i -e 's/⬤//g' {} +
 ```
 
-9. Upload modified `.po` files to Crowdin again.
+10. Upload modified `.po` files to Crowdin again.
