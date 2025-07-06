@@ -3,11 +3,6 @@ Find specific messages ending with `\n` and dump them to file without enclosing 
 find . -type f | xargs grep -I LogError | grep -oP '(?<=_\(\").*(?=\\n\"\))' | uniq > lines.txt
 ```
 
-Locate each message in the source code and strip the trailing `\n`:
-```
-cat lines.txt | xargs -d '\n' -I % find . -type f -name "*.c" -exec sed -i 's/\"%\\n\"/\"%\"/g' {} +
-```
-
 Reformat messages to remove wrapping (add `--no-wrap` option inside `po/update.py`)
 ```
 cd build
@@ -15,6 +10,11 @@ cmake -GNinja -DCMAKE_BUILD_TYPE=Debug ..
 ninja potfiles
 cd ../po
 python update.py ../build/po/FontForge.pot
+```
+
+Locate each message in the source code and strip the trailing `\n`:
+```
+cat lines.txt | xargs -d '\n' -I % find . -type f -name "*.c" -exec sed -i 's/\"%\\n\"/\"%\"/g' {} +
 ```
 
 Locate each message in each of the translation files and strip the trailing `\n` both from it and from its translation. Append `⬤` to the end of `msgstr` to trigger Crowdin update. Crowdin ignores whitespace differences, so when we just strip the newline from `msgstr`, this change is discarded. `⬤` is just a convenient character, which never occurs in the source or in the messages.
