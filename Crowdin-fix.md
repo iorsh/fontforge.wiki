@@ -1,11 +1,11 @@
-Find specific messages ending with `\n` and dump them to file without enclosing double quotes and without trailing `\n`:
+1. Find specific messages ending with `\n` and dump them to file without enclosing double quotes and without trailing `\n`:
 ```
 find . -type f | xargs grep -I LogError | grep -oP '(?<=_\(\").*(?=\\n\"\))' | uniq > lines.txt
 ```
 
-Remove lines with ampersands `&`, they are not supported, and will causes errors.
+2. Remove lines with ampersands `&`, they are not supported, and will causes errors.
 
-Reformat messages to remove wrapping (add `--no-wrap` option inside `po/update.py`)
+3. Reformat messages to remove wrapping (add `--no-wrap` option inside `po/update.py`)
 ```
 cd build
 cmake -GNinja -DCMAKE_BUILD_TYPE=Debug ..
@@ -14,17 +14,17 @@ cd ../po
 python update.py ../build/po/FontForge.pot
 ```
 
-Locate each message in the source code and strip the trailing `\n`:
+4. Locate each message in the source code and strip the trailing `\n`:
 ```
 cat lines.txt | xargs -d '\n' -I % find . -type f -name "*.c" -exec sed -i 's/\"%\\n\"/\"%\"/g' {} +
 ```
 
-Locate each message in each of the translation files and strip the trailing `\n` both from it and from its translation. Append `⬤` to the end of `msgstr` to trigger Crowdin update. Crowdin ignores whitespace differences, so when we just strip the newline from `msgstr`, this change is discarded. `⬤` is just a convenient character, which never occurs in the source or in the messages.
+5. Locate each message in each of the translation files and strip the trailing `\n` both from it and from its translation. Append `⬤` to the end of `msgstr` to trigger Crowdin update. Crowdin ignores whitespace differences, so when we just strip the newline from `msgstr`, this change is discarded. `⬤` is just a convenient character, which never occurs in the source or in the messages.
 ```
 cat lines.txt | xargs -d '\n' -I % find po -type f -name "*.po" -exec sed -i -e 's/\"%\\n\"/\"%\"/g' -e '/\"%\"/{n;s/\\n\"/⬤\"/;}' {} +
 ```
 
-Run script to find numeric Crowdin ids and update the `msgid` values. This is necessary, since just uploading modified `msgid`s would break the relations and just create a bunch of untranslated strings, with all the existing translations being lost. This script is *very* slow.
+6. Run script to find numeric Crowdin ids and update the `msgid` values. This is necessary, since just uploading modified `msgid`s would break the relations and just create a bunch of untranslated strings, with all the existing translations being lost. This script is *very* slow.
 ```
 #!/bin/bash
 
@@ -42,11 +42,11 @@ while IFS= read -r line; do
 done < "$1"
 ```
 
-Upload modified `.po` files to Crowdin - **this must be done after the update script has completed**
+7. Upload modified `.po` files to Crowdin - **this must be done after the update script has completed**
 
-Strip all the circles
+8. Strip all the circles
 ```
 find po -type f -name "*.po" -exec sed -i -e 's/⬤//g' {} +
 ```
 
-Upload modified `.po` files to Crowdin again.
+9. Upload modified `.po` files to Crowdin again.
