@@ -42,7 +42,7 @@ while IFS= read -r line; do
 done < "$1"
 ```
 
-7. Upload modified `.po` files to Crowdin - **this must be done after the update script has completed**
+7. Upload modified `.po` files to Crowdin - **Make sure to check "Approve added translations**. This is necessary to override already approved translations, but unfortunately makes all translations approved.
 
 8. Strip all the circles
 ```
