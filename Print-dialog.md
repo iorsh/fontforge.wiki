@@ -1,14 +1,15 @@
 # Preview tab
 Everything is measured in points (1/72 inch), scaled to selected paper size. Preview panel displays page scaled according to dialog size, pixel size not guaranteed. Result eventually meant for printing.
 * Font name selection - remove. Current UI convention is to show only the current document.
-* Size (pointsize) - mention points explicitly
 * AA (antialiasing) - remove. The smoothing techniques have advanced, there is ClearType. We can't really know how the font would look on different devices and systems, and there is no performance issue anymore. Just let Cairo and FreeType do their magic.
 * Format (pfb, otf, ttf etc) - remove. Pfb is dead, otf/ttf should be decided by outline format (2D or 3D splines). Replaced by "Rendering method".
 * Rendering method - consider adding selection [Cairo / FreeType without hinting / FreeType with hinting]. Does if affect resulting PDF?
 * Shaper - add dropdown
 * Features, languages - keep for shaper
 * [Full font display / full page glyph / sample text] - add selection. Multisize glyphs irrelevant for scalable printing.
-* Text - keep small edit widget with pop-down multiline edit. **Does multiline edit support multiple fonts?**
+* Size (pointsize) - mention points explicitly, applies to Full Font Display
+* Text - keep small edit widget with pop-down multiline edit. **Currently multiline edit supports rich text and OT feature selection per text interval.**
+* Hamburger button for pop-up menu. **What are the items?**
 * DPI - remove, irrelevant for scalable printing.
 * Refresh - remove, should be immediate and automatic.
 * Setup - remove, now part of system printing tab.
@@ -31,3 +32,5 @@ Windows legacy dialog enable: https://www.winhelponline.com/blog/restore-legacy-
 ```
 reg add "HKCU\Software\Microsoft\Print\UnifiedPrintDialog" /v "PreferLegacyPrintDialog" /d 1 /t REG_DWORD /f
 ```
+
+`Ctrl+Shift+S` screenshot functionality not needed. System tools should be used instead.
