@@ -8,7 +8,7 @@ Everything is measured in points (1/72 inch), scaled to selected paper size. Pre
 * Shaper - add dropdown
 * Features, languages - keep for shaper
 * [Full font display / full page glyph / sample text] - add selection. Multisize glyphs irrelevant for scalable printing.
-* Text - keep small edit widget with pop-down multiline edit.
+* Text - keep small edit widget with pop-down multiline edit. **Does multiline edit support multiple fonts?**
 * DPI - remove, irrelevant for scalable printing.
 * Refresh - remove, should be immediate and automatic.
 * Setup - remove, now part of system printing tab.
