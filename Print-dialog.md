@@ -15,6 +15,14 @@ Everything is measured in points (1/72 inch), scaled to selected paper size. Pre
 
 # Display tab
 Shows font as expected to appear on screen. Glyph size driven by pixels.
+* Antialiasing - not needed, will be part of rendering method
+* Rendering method - [Cairo / FreeType without hinting / FreeType with hinting]
+* Font display
+    * Multisize display (same glyph in many sizes)
+    * Multisize display (same line in multiple sizes)
+    * Sample text
+* Text
+* Size (pixel size) - mention pixels explicitly, editable for sample text only
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
