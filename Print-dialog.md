@@ -9,7 +9,7 @@ Everything is measured in points (1/72 inch), scaled to selected paper size. Pre
 * [Full font display / full page glyph / sample text] - add selection. Multisize glyphs irrelevant for scalable printing.
 * Size (pointsize) - mention points explicitly, applies to Full Font Display
 * Text - keep small edit widget with pop-down multiline edit. **Currently multiline edit supports rich text and OT feature selection per text interval.**
-* Hamburger button for pop-up menu. **What are the items?** `open-menu-symbolic`
+* Hamburger button for pop-up menu. **What are the items?** `open-menu-symbolic`, see `GtkMenuButton` widget
 * DPI - remove, irrelevant for scalable printing.
 * Refresh - remove, should be immediate and automatic.
 * Setup - remove, now part of system printing tab.
