@@ -25,6 +25,17 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * Text
 * Size (pixel size) - mention pixels explicitly, editable for sample text only
 
+# Todos
+* rich text condensing
+* rich text size
+* rich text font list ?
+* harfbuzz
+* language + features
+* vertical text
+* glyph display scaling modes
+* paste rich text
+* save and load rich text - RichTextManager
+
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
 
