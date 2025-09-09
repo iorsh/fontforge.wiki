@@ -35,6 +35,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * glyph display scaling modes
 * paste rich text
 * save and load rich text - RichTextManager
+* rich text menu: undo/cut/copy/paste/save as/import/save random/save as image
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
