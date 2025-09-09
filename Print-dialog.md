@@ -29,6 +29,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * rich text condensing
 * rich text size
 * rich text font list ?
+* rich text decode escape sequences
 * harfbuzz
 * language + features
 * vertical text
