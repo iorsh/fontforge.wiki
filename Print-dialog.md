@@ -26,7 +26,6 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * Size (pixel size) - mention pixels explicitly, editable for sample text only
 
 # Todos
-* rich text condensing
 * rich text size
 * rich text font list ?
 * rich text decode escape sequences
@@ -37,6 +36,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * paste rich text
 * save and load rich text - RichTextManager
 * rich text menu: undo/cut/copy/paste/save as/import/save random/save as image
+* refactor cairo printer pagination / page draw
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
