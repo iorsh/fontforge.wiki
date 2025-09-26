@@ -27,9 +27,10 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 
 # Todos
 * [X] rich text size
-* [ ] rich text weight
+* [X] rich text weight
 * [ ] rich text remove all formatting
 * [ ] rich text decode escape sequences
+* [ ] rich text select applicable controls
 * [ ] harfbuzz
 * [ ] language + features
 * [ ] vertical text
