@@ -28,7 +28,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 # Todos
 * [X] rich text size
 * [X] rich text weight
-* [ ] rich text remove all formatting
+* [X] rich text remove all formatting
 * [ ] rich text decode escape sequences
 * [ ] rich text select applicable controls
 * [ ] harfbuzz
@@ -40,6 +40,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] rich text menu: undo/cut/copy/paste/save as/import/save random/save as image
 * [ ] refactor cairo printer pagination / page draw
 * [ ] Fix rendering of horizontal line
+* [ ] CSS (including tooltips)
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
