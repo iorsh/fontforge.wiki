@@ -1,3 +1,9 @@
+# General bugs
+* [ ] Gdraw parent of GTK modal dialog can get events
+* [ ] MacOS modal dialog placed in a corner
+* [ ] Appimage has generic icon
+* [ ] sprintf() uses constant buffer to print localized string - possible overflow
+
 # Functional Debt
 * ❎ Use ideas from `gnome-terminal` to implement grid-driven window resize in Font View
 * ✅ Scroll not consistent
