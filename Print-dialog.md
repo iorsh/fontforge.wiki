@@ -41,6 +41,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] refactor cairo printer pagination / page draw
 * [ ] Fix rendering of horizontal line
 * [ ] CSS (including tooltips)
+* [ ] show glyph selection only
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
