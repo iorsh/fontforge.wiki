@@ -18,8 +18,11 @@
 
 <img width="346" height="250" alt="image" src="https://github.com/user-attachments/assets/e3d4162d-1b56-46c8-bfe9-8d2480d8010a" />
 
+`./gotodlg.c:204:    gd.gw = gw = GDrawCreateTopWindow(NULL,&pos,goto_e_h,&gd,&wattrs);`
+
+<img width="363" height="227" alt="image" src="https://github.com/user-attachments/assets/2432d864-a9f8-4587-963d-472bfdc5ff44" />
+
 ```
-./gotodlg.c:204:    gd.gw = gw = GDrawCreateTopWindow(NULL,&pos,goto_e_h,&gd,&wattrs);
 ./scriptingdlg.c:238:   gw = GDrawCreateTopWindow(NULL,&pos,sd_e_h,&sd,&wattrs);
 ./justifydlg.c:237:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,glyph_e_h,&gld,&wattrs);
 ./justifydlg.c:444:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&gld,&wattrs);
