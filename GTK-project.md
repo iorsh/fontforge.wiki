@@ -1,9 +1,24 @@
+`./scstylesui.c:166:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);`
+
+<img width="426" height="264" alt="image" src="https://github.com/user-attachments/assets/fb2959e1-c929-4586-966c-2a1ed93f0d1c" />
+
+`./scstylesui.c:987:     ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);`
+
+<img width="665" height="680" alt="image" src="https://github.com/user-attachments/assets/989aa328-6a8c-4f96-aefd-af6004b54004" />
+
+`./scstylesui.c:1936:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);`
+
+<img width="449" height="396" alt="image" src="https://github.com/user-attachments/assets/7658bb5a-6d64-45af-b63f-ae0273e5eeb6" />
+
+`./scstylesui.c:2445:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);`
+
+<img width="588" height="867" alt="image" src="https://github.com/user-attachments/assets/e5d2aa10-85d0-4eaf-bd96-b9838c99af80" />
+
+`./scstylesui.c:2940:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);`
+
+<img width="346" height="250" alt="image" src="https://github.com/user-attachments/assets/e3d4162d-1b56-46c8-bfe9-8d2480d8010a" />
+
 ```
-./scstylesui.c:166:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);
-./scstylesui.c:987:     ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);
-./scstylesui.c:1936:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);
-./scstylesui.c:2445:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);
-./scstylesui.c:2940:    ed.gw = gw = GDrawCreateTopWindow(NULL,&pos,style_e_h,&ed,&wattrs);
 ./gotodlg.c:204:    gd.gw = gw = GDrawCreateTopWindow(NULL,&pos,goto_e_h,&gd,&wattrs);
 ./scriptingdlg.c:238:   gw = GDrawCreateTopWindow(NULL,&pos,sd_e_h,&sd,&wattrs);
 ./justifydlg.c:237:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,glyph_e_h,&gld,&wattrs);
