@@ -22,12 +22,27 @@
 
 <img width="363" height="227" alt="image" src="https://github.com/user-attachments/assets/2432d864-a9f8-4587-963d-472bfdc5ff44" />
 
+`./scriptingdlg.c:238:   gw = GDrawCreateTopWindow(NULL,&pos,sd_e_h,&sd,&wattrs);`
+
+<img width="453" height="528" alt="image" src="https://github.com/user-attachments/assets/642f6e35-fe20-4606-a84c-0594338163c2" />
+
+`./justifydlg.c:237:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,glyph_e_h,&gld,&wattrs);`
+
+<img width="486" height="352" alt="image" src="https://github.com/user-attachments/assets/5ec0de39-317c-4a6c-858c-5a8178e4fd7b" />
+
+`./justifydlg.c:444:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&gld,&wattrs);`
+
+<img width="542" height="346" alt="image" src="https://github.com/user-attachments/assets/5428f372-ba4c-4a4a-ac35-026261c12aa0" />
+
+`./justifydlg.c:756:    jd->lgw = gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,jd,&wattrs);`
+
+<img width="1550" height="345" alt="image" src="https://github.com/user-attachments/assets/47f89364-af06-4d23-8131-ffef1a0b18d4" />
+
+`./justifydlg.c:956:    jd.gw = gw = GDrawCreateTopWindow(NULL,&pos,jscripts_e_h,&jd,&wattrs);`
+
+<img width="564" height="351" alt="image" src="https://github.com/user-attachments/assets/235bcd69-9aea-4d27-aeaf-6accb935c026" />
+
 ```
-./scriptingdlg.c:238:   gw = GDrawCreateTopWindow(NULL,&pos,sd_e_h,&sd,&wattrs);
-./justifydlg.c:237:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,glyph_e_h,&gld,&wattrs);
-./justifydlg.c:444:    gld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&gld,&wattrs);
-./justifydlg.c:756:    jd->lgw = gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,jd,&wattrs);
-./justifydlg.c:956:    jd.gw = gw = GDrawCreateTopWindow(NULL,&pos,jscripts_e_h,&jd,&wattrs);
 ./prefs.c:1411:    gw = GDrawCreateTopWindow(NULL,&pos,set_e_h,&sd,&wattrs);
 ./prefs.c:1871:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);
 ./prefs.c:2628:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);
