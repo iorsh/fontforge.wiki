@@ -42,7 +42,6 @@
 
 <img width="564" height="351" alt="image" src="https://github.com/user-attachments/assets/235bcd69-9aea-4d27-aeaf-6accb935c026" />
 
-
 `./prefs.c:1411:    gw = GDrawCreateTopWindow(NULL,&pos,set_e_h,&sd,&wattrs);`
 
 <img width="440" height="280" alt="image" src="https://github.com/user-attachments/assets/45999b7e-e74d-4def-b6b9-90ae9a8581c7" />
@@ -55,7 +54,11 @@
 
 <img width="607" height="252" alt="image" src="https://github.com/user-attachments/assets/60362044-8e0d-42c6-a97a-254ea5552169" />
 
-./bitmapdlg.c:314:    bd.gw = GDrawCreateTopWindow(NULL,&pos,bd_e_h,&bd,&wattrs);
+`./bitmapdlg.c:314:    bd.gw = GDrawCreateTopWindow(NULL,&pos,bd_e_h,&bd,&wattrs);`
+
+<img width="450" height="504" alt="image" src="https://github.com/user-attachments/assets/78f6b514-9790-4f9d-b8eb-76b20e281156" />
+
+```
 ./problems.c:498:       p->explainw = GDrawCreateTopWindow(NULL,&pos,explain_e_h,p,&wattrs);
 ./problems.c:2325:    d.gw = gw = GDrawCreateTopWindow(NULL,&pos,mgask_e_h,&d,&wattrs);
 ./problems.c:3102:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);
