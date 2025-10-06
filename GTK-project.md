@@ -58,11 +58,23 @@
 
 <img width="450" height="504" alt="image" src="https://github.com/user-attachments/assets/78f6b514-9790-4f9d-b8eb-76b20e281156" />
 
+`./problems.c:498:       p->explainw = GDrawCreateTopWindow(NULL,&pos,explain_e_h,p,&wattrs);`
+
+<img width="697" height="207" alt="image" src="https://github.com/user-attachments/assets/cd544219-cbca-4fd6-b172-a7161c5b7b7c" />
+
+`./problems.c:2325:    d.gw = gw = GDrawCreateTopWindow(NULL,&pos,mgask_e_h,&d,&wattrs);`
+
+<img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/600b06c0-2364-448b-a4a6-920b16a195b3" />
+
+`./problems.c:3102:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);`
+
+<img width="400" height="603" alt="image" src="https://github.com/user-attachments/assets/edaef676-79ab-4ea6-a76f-008ccf80c719" />
+
+`./problems.c:5389:    valwin->gw = gw = GDrawCreateTopWindow(NULL,&pos,vw_e_h,valwin,&wattrs);`
+
+<img width="499" height="606" alt="image" src="https://github.com/user-attachments/assets/754e646d-ed3e-4f41-8bb9-23921a6bb701" />
+
 ```
-./problems.c:498:       p->explainw = GDrawCreateTopWindow(NULL,&pos,explain_e_h,p,&wattrs);
-./problems.c:2325:    d.gw = gw = GDrawCreateTopWindow(NULL,&pos,mgask_e_h,&d,&wattrs);
-./problems.c:3102:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);
-./problems.c:5389:    valwin->gw = gw = GDrawCreateTopWindow(NULL,&pos,vw_e_h,valwin,&wattrs);
 ./cvpalettes.c:202:        gw = GDrawCreateTopWindow(NULL,&newpos,eh,user_data,wattrs);
 ./cvpalettes.c:565:     d.gw = GDrawCreateTopWindow(NULL,&pos,toolask_e_h,&d,&wattrs);
 ./cvexportdlg.c:102:    gw = GDrawCreateTopWindow(NULL,&pos,expp_e_h,&done,&wattrs);
