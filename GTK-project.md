@@ -74,9 +74,15 @@
 
 <img width="499" height="606" alt="image" src="https://github.com/user-attachments/assets/754e646d-ed3e-4f41-8bb9-23921a6bb701" />
 
+`./cvpalettes.c:202:        gw = GDrawCreateTopWindow(NULL,&newpos,eh,user_data,wattrs);`
+
+<img width="80" height="399" alt="image" src="https://github.com/user-attachments/assets/b91496fa-6eac-42cc-94e5-35e9ef65ed80" />
+
+`./cvpalettes.c:565:     d.gw = GDrawCreateTopWindow(NULL,&pos,toolask_e_h,&d,&wattrs);`
+
+<img width="357" height="305" alt="image" src="https://github.com/user-attachments/assets/dd2808bb-c829-428c-9b82-3e91481a8704" />
+
 ```
-./cvpalettes.c:202:        gw = GDrawCreateTopWindow(NULL,&newpos,eh,user_data,wattrs);
-./cvpalettes.c:565:     d.gw = GDrawCreateTopWindow(NULL,&pos,toolask_e_h,&d,&wattrs);
 ./cvexportdlg.c:102:    gw = GDrawCreateTopWindow(NULL,&pos,expp_e_h,&done,&wattrs);
 ./cvexportdlg.c:259:    sb.gw = gw = GDrawCreateTopWindow(NULL,&pos,sb_e_h,&sb,&wattrs);
 ./cvexportdlg.c:664:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
