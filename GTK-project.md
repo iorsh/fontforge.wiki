@@ -172,8 +172,17 @@
 ./cvhints.c:422:        hd.gw = gw = GDrawCreateTopWindow(NULL,&pos,rh_e_h,&hd,&wattrs);
 ./cvhints.c:760:        chd.gw = gw = GDrawCreateTopWindow(NULL,&pos,chd_e_h,&chd,&wattrs);
 ./anchorsaway.c:1213:    a.gw = gw = GDrawCreateTopWindow(NULL,&pos,anchord_e_h,&a,&wattrs);
-./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);
-./lookupui.c:1497:    ld->scriptgw = gw = GDrawCreateTopWindow(NULL,&pos,script_e_h,ld,&wattrs);
+```
+
+`./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
+
+<img width="388" height="383" alt="image" src="https://github.com/user-attachments/assets/14dea25f-cb6b-467e-93c2-947f7d26a0b8" />
+
+`./lookupui.c:1497:    ld->scriptgw = gw = GDrawCreateTopWindow(NULL,&pos,script_e_h,ld,&wattrs);`
+
+<img width="564" height="348" alt="image" src="https://github.com/user-attachments/assets/328c93de-1406-47b3-b581-d3fc6911e23f" />
+
+```
 ./lookupui.c:2097:    ld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&ld,&wattrs);
 ./lookupui.c:2669:    acd.gw = gw = GDrawCreateTopWindow(NULL,&pos,acd_e_h,&acd,&wattrs);
 ./lookupui.c:4907:    pstkd.gw = GDrawCreateTopWindow(NULL,&pos,pstkd_e_h,&pstkd,&wattrs);
