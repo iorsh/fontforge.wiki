@@ -82,10 +82,19 @@
 
 <img width="357" height="305" alt="image" src="https://github.com/user-attachments/assets/dd2808bb-c829-428c-9b82-3e91481a8704" />
 
+`./cvexportdlg.c:102:    gw = GDrawCreateTopWindow(NULL,&pos,expp_e_h,&done,&wattrs);`
+
+<img width="532" height="235" alt="image" src="https://github.com/user-attachments/assets/3f8f033f-aa28-44d1-beb2-ce0b8ec42f4c" />
+
+`./cvexportdlg.c:259:    sb.gw = gw = GDrawCreateTopWindow(NULL,&pos,sb_e_h,&sb,&wattrs);`
+
+<img width="294" height="212" alt="image" src="https://github.com/user-attachments/assets/d056cf07-3578-4efc-8700-6f29c4bc3099" />
+
+`./cvexportdlg.c:664:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);`
+
+<img width="486" height="479" alt="image" src="https://github.com/user-attachments/assets/e2496328-1533-4ec5-bfb8-2750c379a554" />
+
 ```
-./cvexportdlg.c:102:    gw = GDrawCreateTopWindow(NULL,&pos,expp_e_h,&done,&wattrs);
-./cvexportdlg.c:259:    sb.gw = gw = GDrawCreateTopWindow(NULL,&pos,sb_e_h,&sb,&wattrs);
-./cvexportdlg.c:664:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
 ./autowidth2dlg.c:145:    wi.gw = gw = GDrawCreateTopWindow(NULL,&pos,AW2_e_h,&wi,&wattrs);
 ./tilepath.c:1075:    tpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,tpd_e_h,&tpd.cv_first,&wattrs);
 ./tilepath.c:1748:    ptd.gw = gw = GDrawCreateTopWindow(NULL,&pos,ptd_e_h,&ptd.cv_first,&wattrs);
