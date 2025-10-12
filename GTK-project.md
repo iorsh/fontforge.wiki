@@ -94,14 +94,33 @@
 
 <img width="486" height="479" alt="image" src="https://github.com/user-attachments/assets/e2496328-1533-4ec5-bfb8-2750c379a554" />
 
+`./autowidth2dlg.c:145:    wi.gw = gw = GDrawCreateTopWindow(NULL,&pos,AW2_e_h,&wi,&wattrs);`
+
+<img width="521" height="338" alt="image" src="https://github.com/user-attachments/assets/2b7adc50-bc64-4d7d-ac41-524c2daaa458" />
+
+`./tilepath.c:1075:    tpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,tpd_e_h,&tpd.cv_first,&wattrs);`
+
+<img width="1016" height="450" alt="image" src="https://github.com/user-attachments/assets/2c5d85d5-1bb9-4b34-9788-30ae3b5e1e7f" />
+
+`./tilepath.c:1748:    ptd.gw = gw = GDrawCreateTopWindow(NULL,&pos,ptd_e_h,&ptd.cv_first,&wattrs);`
+
+<img width="413" height="448" alt="image" src="https://github.com/user-attachments/assets/d31badbf-6a0b-4246-af8f-3fb1a59ed275" />
+
+`./mmdlg.c:624:  mmcb.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmcb_e_h,&mmcb,&wattrs);`
+
+<img width="490" height="413" alt="image" src="https://github.com/user-attachments/assets/86945d3a-1ed9-4fd1-9581-cae1058be754" />
+
+`./mmdlg.c:726:  mmcb.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmcb_e_h,&mmcb,&wattrs);` Apple-stype MM font
+
+`./mmdlg.c:1047:    esd.gw = gw = GDrawCreateTopWindow(NULL,&pos,esd_eh,&esd,&wattrs);`
+
+<img width="477" height="607" alt="image" src="https://github.com/user-attachments/assets/369a1b49-b8ff-42ae-a8d2-d6b8d2166846" />
+
+`./mmdlg.c:2550:    mmw.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmw_e_h,&mmw,&wattrs);`
+
+<img width="607" height="580" alt="image" src="https://github.com/user-attachments/assets/7022b178-88d4-4d63-86d7-dffb5b548962" />
+
 ```
-./autowidth2dlg.c:145:    wi.gw = gw = GDrawCreateTopWindow(NULL,&pos,AW2_e_h,&wi,&wattrs);
-./tilepath.c:1075:    tpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,tpd_e_h,&tpd.cv_first,&wattrs);
-./tilepath.c:1748:    ptd.gw = gw = GDrawCreateTopWindow(NULL,&pos,ptd_e_h,&ptd.cv_first,&wattrs);
-./mmdlg.c:624:  mmcb.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmcb_e_h,&mmcb,&wattrs);
-./mmdlg.c:726:  mmcb.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmcb_e_h,&mmcb,&wattrs);
-./mmdlg.c:1047:    esd.gw = gw = GDrawCreateTopWindow(NULL,&pos,esd_eh,&esd,&wattrs);
-./mmdlg.c:2550:    mmw.gw = gw = GDrawCreateTopWindow(NULL,&pos,mmw_e_h,&mmw,&wattrs);
 ./charinfo.c:313:       hi.gw = GDrawCreateTopWindow(NULL,&pos,hi_e_h,&hi,&wattrs);
 ./charinfo.c:2298:    dvd.gw = gw = GDrawCreateTopWindow(NULL,&pos,devtabdlg_e_h,&dvd,&wattrs);
 ./charinfo.c:4348:      ci->gw = GDrawCreateTopWindow(NULL,&pos,ci_e_h,ci,&wattrs);
