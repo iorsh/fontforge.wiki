@@ -120,11 +120,23 @@
 
 <img width="607" height="580" alt="image" src="https://github.com/user-attachments/assets/7022b178-88d4-4d63-86d7-dffb5b548962" />
 
+`./charinfo.c:313:       hi.gw = GDrawCreateTopWindow(NULL,&pos,hi_e_h,&hi,&wattrs);`
+
+<img width="458" height="520" alt="image" src="https://github.com/user-attachments/assets/41c3af9f-6140-434c-816b-3a42ca4c4269" />
+
+`./charinfo.c:2298:    dvd.gw = gw = GDrawCreateTopWindow(NULL,&pos,devtabdlg_e_h,&dvd,&wattrs);`
+
+<img width="515" height="353" alt="image" src="https://github.com/user-attachments/assets/dbef326e-ef78-4507-a168-ba96160389fa" />
+
+`./charinfo.c:4348:      ci->gw = GDrawCreateTopWindow(NULL,&pos,ci_e_h,ci,&wattrs);`
+
+<img width="936" height="681" alt="image" src="https://github.com/user-attachments/assets/e0e665f2-2370-4669-988f-91aa7b0323fe" />
+
+`./charinfo.c:5379:      gw = GDrawCreateTopWindow(NULL,&pos,selpst_e_h,&sld,&wattrs);`
+
+<img width="459" height="294" alt="image" src="https://github.com/user-attachments/assets/1fdf445f-47fe-463f-b3f2-072869419f6a" />
+
 ```
-./charinfo.c:313:       hi.gw = GDrawCreateTopWindow(NULL,&pos,hi_e_h,&hi,&wattrs);
-./charinfo.c:2298:    dvd.gw = gw = GDrawCreateTopWindow(NULL,&pos,devtabdlg_e_h,&dvd,&wattrs);
-./charinfo.c:4348:      ci->gw = GDrawCreateTopWindow(NULL,&pos,ci_e_h,ci,&wattrs);
-./charinfo.c:5379:      gw = GDrawCreateTopWindow(NULL,&pos,selpst_e_h,&sld,&wattrs);
 ./nonlineartransui.c:81:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);
 ./nonlineartransui.c:334:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);
 ./fvfontsdlg.c:188:     gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,&d,&wattrs);
