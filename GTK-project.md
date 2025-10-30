@@ -136,17 +136,47 @@
 
 <img width="459" height="294" alt="image" src="https://github.com/user-attachments/assets/1fdf445f-47fe-463f-b3f2-072869419f6a" />
 
+`./nonlineartransui.c:81:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);`
+
+<img width="482" height="217" alt="image" src="https://github.com/user-attachments/assets/cc01f02e-640c-4fea-9c15-0eaaf321350f" />
+
+`./nonlineartransui.c:334:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);`
+
+<img width="453" height="430" alt="image" src="https://github.com/user-attachments/assets/7f4d140e-94b4-4b38-8009-499332b93e66" />
+
+`./fvfontsdlg.c:188:     gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,&d,&wattrs);`
+
+<img width="352" height="230" alt="image" src="https://github.com/user-attachments/assets/ecc0e315-a2c7-4b19-b70a-f27c2856a916" />
+
+`./fvfontsdlg.c:343:    gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,&d,&wattrs);`
+
+<img width="419" height="279" alt="image" src="https://github.com/user-attachments/assets/3f7824d5-c792-4c77-9104-5d2103a8a239" />
+
+`./simplifydlg.c:159:    gw = GDrawCreateTopWindow(NULL,&pos,sim_e_h,&sim,&wattrs);`
+
+<img width="347" height="568" alt="image" src="https://github.com/user-attachments/assets/b8bd5af0-0515-4ea0-bd89-1101c9071670" />
+
+`./savefontdlg.c:547:    gw = GDrawCreateTopWindow(NULL,&pos,sod_e_h,d,&wattrs);`
+
+<img width="588" height="653" alt="image" src="https://github.com/user-attachments/assets/e49bbfab-79b4-49b0-be37-a04019d63304" />
+
+`./savefontdlg.c:1015:   gw = GDrawCreateTopWindow(NULL,&pos,br_e_h,&done,&wattrs);`
+
+<img width="346" height="297" alt="image" src="https://github.com/user-attachments/assets/82c023ea-fbe9-4db9-acea-815e05911fbf" />
+
+`./savefontdlg.c:2134:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);`
+
+<img width="587" height="769" alt="image" src="https://github.com/user-attachments/assets/7267d8a6-f517-433f-a3c3-d5e85017cbf5" />
+
+`./displayfonts.c:300:    pi->setup = GDrawCreateTopWindow(NULL,&pos,pg_e_h,pi,&wattrs);`
+
+<img width="424" height="325" alt="image" src="https://github.com/user-attachments/assets/f9c904cb-3b7f-46b8-a1c0-46aa39ad4b3e" />
+
+`./displayfonts.c:1616:    active->gw = GDrawCreateTopWindow(NULL,&pos,dsp_e_h,active,&wattrs);`
+
+<img width="771" height="864" alt="image" src="https://github.com/user-attachments/assets/ff393f01-7dd8-40d3-9e30-7dc8d0d86163" />
+
 ```
-./nonlineartransui.c:81:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);
-./nonlineartransui.c:334:    d.gw = GDrawCreateTopWindow(NULL,&pos,nld_e_h,&d,&wattrs);
-./fvfontsdlg.c:188:     gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,&d,&wattrs);
-./fvfontsdlg.c:343:    gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,&d,&wattrs);
-./simplifydlg.c:159:    gw = GDrawCreateTopWindow(NULL,&pos,sim_e_h,&sim,&wattrs);
-./savefontdlg.c:547:    gw = GDrawCreateTopWindow(NULL,&pos,sod_e_h,d,&wattrs);
-./savefontdlg.c:1015:   gw = GDrawCreateTopWindow(NULL,&pos,br_e_h,&done,&wattrs);
-./savefontdlg.c:2134:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
-./displayfonts.c:300:    pi->setup = GDrawCreateTopWindow(NULL,&pos,pg_e_h,pi,&wattrs);
-./displayfonts.c:1616:    active->gw = GDrawCreateTopWindow(NULL,&pos,dsp_e_h,active,&wattrs);
 ./cvdgloss.c:1221:    dv->gloss = GDrawCreateTopWindow(NULL,&pos,dvgloss_e_h,dv,&wattrs);
 ./showatt.c:2807:    att->gw = GDrawCreateTopWindow(NULL,&pos,att_e_h,att,&wattrs);
 ./showatt.c:3125:       gw = GDrawCreateTopWindow(NULL,&pos,fc_e_h,&d,&wattrs);
