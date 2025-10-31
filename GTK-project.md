@@ -243,13 +243,31 @@
 
 <img width="564" height="348" alt="image" src="https://github.com/user-attachments/assets/328c93de-1406-47b3-b581-d3fc6911e23f" />
 
+`./lookupui.c:2097:    ld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&ld,&wattrs);`
+
+<img width="550" height="611" alt="image" src="https://github.com/user-attachments/assets/5e76345d-1b9c-4e26-a2a1-e77a2906ae2e" />
+
+`./lookupui.c:2669:    acd.gw = gw = GDrawCreateTopWindow(NULL,&pos,acd_e_h,&acd,&wattrs);`
+
+<img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/68086f64-b376-4a7a-9439-27c40f438e1b" />
+
+`./lookupui.c:4907:    pstkd.gw = GDrawCreateTopWindow(NULL,&pos,pstkd_e_h,&pstkd,&wattrs);`
+
+<img width="667" height="983" alt="image" src="https://github.com/user-attachments/assets/12cb3d7d-f286-47af-9882-924ee216c913" />
+
+`./lookupui.c:5939:    kf.gw = GDrawCreateTopWindow(NULL,&pos,kf_e_h,&kf,&wattrs);`
+
+<img width="593" height="851" alt="image" src="https://github.com/user-attachments/assets/5b5675e7-ed59-45df-a389-42c80a49e770" />
+
+`./lookupui.c:6542:    arl.gw = gw = GDrawCreateTopWindow(NULL,&pos,arl_e_h,&arl,&wattrs);`
+
+<img width="427" height="210" alt="image" src="https://github.com/user-attachments/assets/680cb5c8-fdeb-48b1-8417-7279e3a60ef0" />
+
+`./lookupui.c:6863:    mrd.gw = gw = GDrawCreateTopWindow(NULL,&pos,mrd_e_h,&mrd,&wattrs);`
+
+<img width="666" height="385" alt="image" src="https://github.com/user-attachments/assets/ff5e255f-533c-47e0-a57b-cf9eaa563770" />
+
 ```
-./lookupui.c:2097:    ld.gw = gw = GDrawCreateTopWindow(NULL,&pos,lookup_e_h,&ld,&wattrs);
-./lookupui.c:2669:    acd.gw = gw = GDrawCreateTopWindow(NULL,&pos,acd_e_h,&acd,&wattrs);
-./lookupui.c:4907:    pstkd.gw = GDrawCreateTopWindow(NULL,&pos,pstkd_e_h,&pstkd,&wattrs);
-./lookupui.c:5939:    kf.gw = GDrawCreateTopWindow(NULL,&pos,kf_e_h,&kf,&wattrs);
-./lookupui.c:6542:    arl.gw = gw = GDrawCreateTopWindow(NULL,&pos,arl_e_h,&arl,&wattrs);
-./lookupui.c:6863:    mrd.gw = gw = GDrawCreateTopWindow(NULL,&pos,mrd_e_h,&mrd,&wattrs);
 ./combinations.c:1118:    kpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,kpd_e_h,&kpd,&wattrs);
 ./cvimportdlg.c:290:    gw = GDrawCreateTopWindow(NULL,&pos,impp_e_h,&done,&wattrs);
 ./cvimportdlg.c:819:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
