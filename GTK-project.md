@@ -178,15 +178,45 @@
 
 ```
 ./cvdgloss.c:1221:    dv->gloss = GDrawCreateTopWindow(NULL,&pos,dvgloss_e_h,dv,&wattrs);
-./showatt.c:2807:    att->gw = GDrawCreateTopWindow(NULL,&pos,att_e_h,att,&wattrs);
-./showatt.c:3125:       gw = GDrawCreateTopWindow(NULL,&pos,fc_e_h,&d,&wattrs);
-./metricsview.c:3256:    pxsz.gw = gw = GDrawCreateTopWindow(NULL,&pos,pxsz_e_h,&pxsz,&wattrs);
-./metricsview.c:5326:    mv->gw = gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,mv,&wattrs);
-./uiutil.c:401:    errdata.gw = gw = GDrawCreateTopWindow(NULL,&pos,warnings_e_h,&errdata,&wattrs);
-./layer2layer.c:214:    d.gw = gw = GDrawCreateTopWindow(NULL,&pos,l2l_e_h,&d,&wattrs);
-./kernclass.c:2870:    kcd->gw = gw = GDrawCreateTopWindow(NULL,&pos,kcd_e_h,kcd,&wattrs);
-./kernclass.c:3355:    kcld->gw = GDrawCreateTopWindow(NULL,&pos,kcl_e_h,kcld,&wattrs);
-./kernclass.c:3515:    kcd.gw = gw = GDrawCreateTopWindow(NULL,&pos,kcd_e_h,&kcd,&wattrs);
+```
+
+`./showatt.c:2807:    att->gw = GDrawCreateTopWindow(NULL,&pos,att_e_h,att,&wattrs);`
+
+<img width="474" height="393" alt="image" src="https://github.com/user-attachments/assets/449705ee-7ef7-4cc1-afe2-6463c5074b9f" />
+
+`./showatt.c:3125:       gw = GDrawCreateTopWindow(NULL,&pos,fc_e_h,&d,&wattrs);`
+
+<img width="376" height="580" alt="image" src="https://github.com/user-attachments/assets/fb429a3c-1ec3-457a-80b1-2635e8308891" />
+
+`./metricsview.c:3256:    pxsz.gw = gw = GDrawCreateTopWindow(NULL,&pos,pxsz_e_h,&pxsz,&wattrs);`
+
+<img width="345" height="207" alt="image" src="https://github.com/user-attachments/assets/607f7c0a-d297-4719-a8cc-0d2ba5ba64b6" />
+
+`./metricsview.c:5326:    mv->gw = gw = GDrawCreateTopWindow(NULL,&pos,mv_e_h,mv,&wattrs);`
+
+<img width="681" height="456" alt="image" src="https://github.com/user-attachments/assets/9ced354c-10dd-4540-aad1-a40bae92a08a" />
+
+`./uiutil.c:401:    errdata.gw = gw = GDrawCreateTopWindow(NULL,&pos,warnings_e_h,&errdata,&wattrs);`
+
+<img width="707" height="247" alt="image" src="https://github.com/user-attachments/assets/702a24d4-2db1-4394-a7de-8953f33a2840" />
+
+`./layer2layer.c:214:    d.gw = gw = GDrawCreateTopWindow(NULL,&pos,l2l_e_h,&d,&wattrs);`
+
+<img width="345" height="282" alt="image" src="https://github.com/user-attachments/assets/4df144b4-12c9-4dd9-af38-8cbc577c573f" />
+
+`./kernclass.c:2870:    kcd->gw = gw = GDrawCreateTopWindow(NULL,&pos,kcd_e_h,kcd,&wattrs);`
+
+<img width="1334" height="819" alt="image" src="https://github.com/user-attachments/assets/5f25871d-06f9-49d1-bd64-d6ef45f9f9dd" />
+
+`./kernclass.c:3355:    kcld->gw = GDrawCreateTopWindow(NULL,&pos,kcl_e_h,kcld,&wattrs);`
+
+<img width="677" height="368" alt="image" src="https://github.com/user-attachments/assets/9f1fc96a-8ed1-4bee-8e05-cf1e2813f0ce" />
+
+`./kernclass.c:3515:    kcd.gw = gw = GDrawCreateTopWindow(NULL,&pos,kcd_e_h,&kcd,&wattrs);`
+
+<img width="707" height="589" alt="image" src="https://github.com/user-attachments/assets/21ae6ecf-4b21-4195-87fc-b9cceb7804b0" />
+
+```
 ./fontview.c:1153:    gw = GDrawCreateTopWindow(NULL,&pos,feat_e_h,&d,&wattrs);
 ./fontview.c:2114:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);
 ./fontview.c:2389:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);
@@ -235,7 +265,7 @@
 ./anchorsaway.c:1213:    a.gw = gw = GDrawCreateTopWindow(NULL,&pos,anchord_e_h,&a,&wattrs);
 ```
 
-`./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
+✅`./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
 
 <img width="388" height="383" alt="image" src="https://github.com/user-attachments/assets/14dea25f-cb6b-467e-93c2-947f7d26a0b8" />
 
