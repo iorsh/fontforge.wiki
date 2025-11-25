@@ -216,20 +216,44 @@
 
 <img width="707" height="589" alt="image" src="https://github.com/user-attachments/assets/21ae6ecf-4b21-4195-87fc-b9cceb7804b0" />
 
+`./fontview.c:1153:    gw = GDrawCreateTopWindow(NULL,&pos,feat_e_h,&d,&wattrs);`
+
+<img width="510" height="474" alt="image" src="https://github.com/user-attachments/assets/181d01f8-7f18-4746-bee6-4a1ad4b58097" />
+
+`./fontview.c:2114:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);`
+
+<img width="339" height="424" alt="image" src="https://github.com/user-attachments/assets/fb7fc444-7a52-4e01-ab69-2f0092e35e9b" />
+
+`./fontview.c:2389:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);`
+
+<img width="519" height="344" alt="image" src="https://github.com/user-attachments/assets/881d0beb-7795-481c-8397-cdad532e4959" />
+
+`./fontview.c:3382:    gw = GDrawCreateTopWindow(NULL,&pos,md_e_h,&d,&wattrs);`
+
+<img width="345" height="297" alt="image" src="https://github.com/user-attachments/assets/3f8e05e0-6041-4901-9150-5a5f9d7031f7" />
+
+`./fontview.c:7468:    fv->gw = gw = GDrawCreateTopWindow(NULL,&pos,fv_e_h,fv,&wattrs);`
+
+<img width="659" height="276" alt="image" src="https://github.com/user-attachments/assets/2e28cede-66d1-49a9-8467-e0a68527d840" />
+
+`./fontview.c:8039:    gs.gw = GDrawCreateTopWindow(NULL,&pos,gs_e_h,&gs,&wattrs);`
+
+<img width="469" height="420" alt="image" src="https://github.com/user-attachments/assets/4aeb4c9b-9216-461a-a8d8-60984663a480" />
+
 ```
-./fontview.c:1153:    gw = GDrawCreateTopWindow(NULL,&pos,feat_e_h,&d,&wattrs);
-./fontview.c:2114:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);
-./fontview.c:2389:    gw = GDrawCreateTopWindow(NULL,&pos,ss_e_h,&done,&wattrs);
-./fontview.c:3382:    gw = GDrawCreateTopWindow(NULL,&pos,md_e_h,&d,&wattrs);
-./fontview.c:7468:    fv->gw = gw = GDrawCreateTopWindow(NULL,&pos,fv_e_h,fv,&wattrs);
-./fontview.c:8039:    gs.gw = GDrawCreateTopWindow(NULL,&pos,gs_e_h,&gs,&wattrs);
 ./cvdebug.c:1702:    dv->raster = GDrawCreateTopWindow(NULL,&pos,dvraster_e_h,dv,&wattrs);
 ./cvdebug.c:1719:    dv->regs = GDrawCreateTopWindow(NULL,&pos,dvreg_e_h,dv,&wattrs);
 ./cvdebug.c:1745:    dv->stack = GDrawCreateTopWindow(NULL,&pos,dvstack_e_h,dv,&wattrs);
 ./cvdebug.c:1771:    dv->storage = GDrawCreateTopWindow(NULL,&pos,dvstore_e_h,dv,&wattrs);
 ./cvdebug.c:1815:    dv->points = GDrawCreateTopWindow(NULL,&pos,dvpoints_e_h,dv,&wattrs);
 ./cvdebug.c:1930:    dv->cvt = GDrawCreateTopWindow(NULL,&pos,dvcvt_e_h,dv,&wattrs);
-./alignment.c:409:      gw = GDrawCreateTopWindow(NULL,&pos,rcd_e_h,&rcd,&wattrs);
+```
+
+`./alignment.c:409:      gw = GDrawCreateTopWindow(NULL,&pos,rcd_e_h,&rcd,&wattrs);`
+
+<img width="535" height="256" alt="image" src="https://github.com/user-attachments/assets/8dec5ed9-62d5-4961-b7ae-5a53e9dcdce1" />
+
+```
 ./openfontdlg.c:372:    gw = GDrawCreateTopWindow(NULL,&pos,filter_e_h,&d,&wattrs);
 ./openfontdlg.c:652:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
 ./cvstroke.c:666:       sd.gw = gw = GDrawCreateTopWindow(NULL,&pos,stroke_e_h,&sd.cv_stroke,&wattrs);
