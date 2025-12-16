@@ -253,18 +253,45 @@
 
 <img width="535" height="256" alt="image" src="https://github.com/user-attachments/assets/8dec5ed9-62d5-4961-b7ae-5a53e9dcdce1" />
 
+`./openfontdlg.c:372:    gw = GDrawCreateTopWindow(NULL,&pos,filter_e_h,&d,&wattrs);`
+
+<img width="558" height="490" alt="image" src="https://github.com/user-attachments/assets/a5fe4158-6d62-4ed4-8c7d-401720960259" />
+
+`./openfontdlg.c:652:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);`
+
+<img width="510" height="555" alt="image" src="https://github.com/user-attachments/assets/51a01adb-9070-4394-a598-7ba755568ccd" />
+
+`./cvstroke.c:666:       sd.gw = gw = GDrawCreateTopWindow(NULL,&pos,stroke_e_h,&sd.cv_stroke,&wattrs);`
+
+<img width="712" height="754" alt="image" src="https://github.com/user-attachments/assets/cc513fc9-99de-45c9-bcb1-4fbe2cebff16" />
+
+`./cvstroke.c:1817:    gdd.gw = gw = GDrawCreateTopWindow(NULL,&pos,gdd_e_h,&gdd.cv_grad,&wattrs);`
+`./cvstroke.c:2327:    gw = GDrawCreateTopWindow(NULL,&pos,pat_e_h,ld,&wattrs);`
+`./cvstroke.c:2801:    ld.gw = gw = GDrawCreateTopWindow(NULL,&pos,layer_e_h,&ld,&wattrs);`
+
+Unused ???
+
+`./contextchain.c:2104:    ccd->gw = gw = GDrawCreateTopWindow(NULL,&pos,ccd_e_h,ccd,&wattrs);`
+
+<img width="610" height="674" alt="image" src="https://github.com/user-attachments/assets/16f5aee0-7f96-4535-b2ab-c35117d6726f" />
+
+`./bitmapview.c:2382:    bv->gw = gw = GDrawCreateTopWindow(NULL,&pos,bv_e_h,bv,&wattrs);`
+
+<img width="486" height="446" alt="image" src="https://github.com/user-attachments/assets/964b738e-820e-4204-b6ec-1effd2d4e503" />
+
+`./macencui.c:462:    gw = GDrawCreateTopWindow(NULL,&pos,name_e_h,&nd,&wattrs);`
+
+<img width="490" height="243" alt="image" src="https://github.com/user-attachments/assets/e1fcd7e9-79ed-47ca-b1b3-9167704db998" />
+
+`./macencui.c:819:    gw = GDrawCreateTopWindow(NULL,&pos,set_e_h,&sd,&wattrs);`
+
+<img width="490" height="402" alt="image" src="https://github.com/user-attachments/assets/c180f623-f213-4e5b-a468-f872219db061" />
+
+`./macencui.c:1120:    gw = GDrawCreateTopWindow(NULL,&pos,feat_e_h,&fd,&wattrs);`
+
+<img width="489" height="660" alt="image" src="https://github.com/user-attachments/assets/b709ff9b-acfd-4acc-8d88-207bd82109ee" />
+
 ```
-./openfontdlg.c:372:    gw = GDrawCreateTopWindow(NULL,&pos,filter_e_h,&d,&wattrs);
-./openfontdlg.c:652:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
-./cvstroke.c:666:       sd.gw = gw = GDrawCreateTopWindow(NULL,&pos,stroke_e_h,&sd.cv_stroke,&wattrs);
-./cvstroke.c:1817:    gdd.gw = gw = GDrawCreateTopWindow(NULL,&pos,gdd_e_h,&gdd.cv_grad,&wattrs);
-./cvstroke.c:2327:    gw = GDrawCreateTopWindow(NULL,&pos,pat_e_h,ld,&wattrs);
-./cvstroke.c:2801:    ld.gw = gw = GDrawCreateTopWindow(NULL,&pos,layer_e_h,&ld,&wattrs);
-./contextchain.c:2104:    ccd->gw = gw = GDrawCreateTopWindow(NULL,&pos,ccd_e_h,ccd,&wattrs);
-./bitmapview.c:2382:    bv->gw = gw = GDrawCreateTopWindow(NULL,&pos,bv_e_h,bv,&wattrs);
-./macencui.c:462:    gw = GDrawCreateTopWindow(NULL,&pos,name_e_h,&nd,&wattrs);
-./macencui.c:819:    gw = GDrawCreateTopWindow(NULL,&pos,set_e_h,&sd,&wattrs);
-./macencui.c:1120:    gw = GDrawCreateTopWindow(NULL,&pos,feat_e_h,&fd,&wattrs);
 ./bdfinfo.c:776:    bd.gw = gw = GDrawCreateTopWindow(NULL,&pos,bdfp_e_h,&bd,&wattrs);
 ./cvgridfit.c:233:    fsd.gw = gw = GDrawCreateTopWindow(NULL,&pos,fsd_e_h,&fsd,&wattrs);
 ./histograms.c:795:    hist.gw = gw = GDrawCreateTopWindow(NULL,&pos,hist_e_h,&hist,&wattrs);
