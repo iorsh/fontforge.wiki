@@ -291,29 +291,81 @@ Unused ???
 
 <img width="489" height="660" alt="image" src="https://github.com/user-attachments/assets/b709ff9b-acfd-4acc-8d88-207bd82109ee" />
 
+`./bdfinfo.c:776:    bd.gw = gw = GDrawCreateTopWindow(NULL,&pos,bdfp_e_h,&bd,&wattrs);`
+
+<img width="598" height="427" alt="image" src="https://github.com/user-attachments/assets/fc583e2c-2348-4c22-a6d1-08298675d124" />
+
+`./cvgridfit.c:233:    fsd.gw = gw = GDrawCreateTopWindow(NULL,&pos,fsd_e_h,&fsd,&wattrs);`
+
+<img width="407" height="261" alt="image" src="https://github.com/user-attachments/assets/59640726-bb52-41d6-b4e7-da1ab13cda08" />
+
+`./histograms.c:795:    hist.gw = gw = GDrawCreateTopWindow(NULL,&pos,hist_e_h,&hist,&wattrs);`
+
+<img width="411" height="488" alt="image" src="https://github.com/user-attachments/assets/409a8f25-0b71-43e0-b44f-ab891051a8b0" />
+
+`./math.c:758:    md.gw = gw = GDrawCreateTopWindow(NULL,&pos,gc_e_h,&md,&wattrs);`
+
+<img width="517" height="345" alt="image" src="https://github.com/user-attachments/assets/6fdd8e72-d50f-4ae0-8d97-b04baaf0a46d" />
+
+`./math.c:1044:    md.gw = gw = GDrawCreateTopWindow(NULL,&pos,math_e_h,&md,&wattrs);`
+
+<img width="858" height="607" alt="image" src="https://github.com/user-attachments/assets/8b2e41b8-8340-4469-8911-5c93f7209ba3" />
+
+`./math.c:1871:    mkd.gw = gw = GDrawCreateTopWindow(NULL,&pos,mkd_e_h,&mkd.cv_topright,&wattrs);`
+
+<img width="1071" height="493" alt="image" src="https://github.com/user-attachments/assets/b6e2c080-3600-4df7-9960-899f9373fc2e" />
+
+`./multidialog.c:493:    gw = GDrawCreateTopWindow(NULL, &pos, md_e_h, &mds, &wattrs);`
+
+<img width="508" height="228" alt="image" src="https://github.com/user-attachments/assets/def6618d-b367-4246-b41a-136ce833ea7a" />
+
+`./cvpointer.c:1942:     pa.gw = gw = GDrawCreateTopWindow(NULL,&pos,spa_e_h,&pa,&wattrs);`
+
+<img width="361" height="355" alt="image" src="https://github.com/user-attachments/assets/a6b03aea-54c0-4456-b03f-cc88d9e48be1" />
+
+`./fvmetricsdlg.c:154:   cwd.gw = winds[wtype] = GDrawCreateTopWindow(NULL,&pos,cwd_e_h,&cwd,&wattrs);`
+
+<img width="543" height="362" alt="image" src="https://github.com/user-attachments/assets/f104f57d-c2b5-4b21-b33a-aa32771e20fc" />
+
 ```
-./bdfinfo.c:776:    bd.gw = gw = GDrawCreateTopWindow(NULL,&pos,bdfp_e_h,&bd,&wattrs);
-./cvgridfit.c:233:    fsd.gw = gw = GDrawCreateTopWindow(NULL,&pos,fsd_e_h,&fsd,&wattrs);
-./histograms.c:795:    hist.gw = gw = GDrawCreateTopWindow(NULL,&pos,hist_e_h,&hist,&wattrs);
-./math.c:758:    md.gw = gw = GDrawCreateTopWindow(NULL,&pos,gc_e_h,&md,&wattrs);
-./math.c:1044:    md.gw = gw = GDrawCreateTopWindow(NULL,&pos,math_e_h,&md,&wattrs);
-./math.c:1871:    mkd.gw = gw = GDrawCreateTopWindow(NULL,&pos,mkd_e_h,&mkd.cv_topright,&wattrs);
-./multidialog.c:493:    gw = GDrawCreateTopWindow(NULL, &pos, md_e_h, &mds, &wattrs);
-./cvpointer.c:1942:     pa.gw = gw = GDrawCreateTopWindow(NULL,&pos,spa_e_h,&pa,&wattrs);
-./fvmetricsdlg.c:154:   cwd.gw = winds[wtype] = GDrawCreateTopWindow(NULL,&pos,cwd_e_h,&cwd,&wattrs);
 ./deltaui.c:239:    data->gw = gw = GDrawCreateTopWindow(NULL,&pos,delta_e_h,data,&wattrs);
 ./deltaui.c:994:    qg->gw = gw = GDrawCreateTopWindow(NULL,&pos,qg_e_h,qg,&wattrs);
 ./ttfinstrsui.c:738:    iv->gw = gw = GDrawCreateTopWindow(NULL,&pos,iv_e_h,iv,&wattrs);
 ./ttfinstrsui.c:1430:    sv->gw = gw = GDrawCreateTopWindow(NULL,&pos,sv_e_h,sv,&wattrs);
 ./ttfinstrsui.c:1745:    mp.gw = gw = GDrawCreateTopWindow(NULL,&pos,mp_e_h,&mp,&wattrs);
-./cvgetinfo.c:356:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);
-./cvgetinfo.c:676:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);
-./cvgetinfo.c:1386:     gi.gw = GDrawCreateTopWindow(NULL,&pos,ai_e_h,&gi,&wattrs);
-./cvgetinfo.c:2715:     gi->gw = GDrawCreateTopWindow(NULL,&pos,pi_e_h,gi,&wattrs);
-./cvgetinfo.c:3532:     gip->gw = GDrawCreateTopWindow(NULL,&pos,spi_e_h,gip,&wattrs);
-./cvhints.c:422:        hd.gw = gw = GDrawCreateTopWindow(NULL,&pos,rh_e_h,&hd,&wattrs);
-./cvhints.c:760:        chd.gw = gw = GDrawCreateTopWindow(NULL,&pos,chd_e_h,&chd,&wattrs);
-./anchorsaway.c:1213:    a.gw = gw = GDrawCreateTopWindow(NULL,&pos,anchord_e_h,&a,&wattrs);
+```
+
+`./cvgetinfo.c:356:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);`
+
+<img width="422" height="641" alt="image" src="https://github.com/user-attachments/assets/fdd99ee2-4d5c-4616-b21f-7c2483ecfcdd" />
+
+`./cvgetinfo.c:676:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);`
+
+<img width="325" height="202" alt="image" src="https://github.com/user-attachments/assets/92bee2b6-b860-43a3-8d89-07082891a4ef" />
+
+`./cvgetinfo.c:1386:     gi.gw = GDrawCreateTopWindow(NULL,&pos,ai_e_h,&gi,&wattrs);`
+
+<img width="393" height="501" alt="image" src="https://github.com/user-attachments/assets/8515723f-ffec-4db0-8203-6c130e518d28" />
+
+`./cvgetinfo.c:2715:     gi->gw = GDrawCreateTopWindow(NULL,&pos,pi_e_h,gi,&wattrs);`
+
+<img width="420" height="803" alt="image" src="https://github.com/user-attachments/assets/d1f2b838-0d1c-49ed-8a9f-432ee598a006" />
+
+`./cvgetinfo.c:3532:     gip->gw = GDrawCreateTopWindow(NULL,&pos,spi_e_h,gip,&wattrs);`
+
+<img width="433" height="313" alt="image" src="https://github.com/user-attachments/assets/bb80906e-c655-4bb7-a2c0-742f83bdca62" />
+
+`./cvhints.c:422:        hd.gw = gw = GDrawCreateTopWindow(NULL,&pos,rh_e_h,&hd,&wattrs);`
+
+<img width="410" height="392" alt="image" src="https://github.com/user-attachments/assets/c577bf0b-65f2-493c-8a2d-80915aaaffe0" />
+
+`./cvhints.c:760:        chd.gw = gw = GDrawCreateTopWindow(NULL,&pos,chd_e_h,&chd,&wattrs);`
+
+<img width="317" height="212" alt="image" src="https://github.com/user-attachments/assets/47f8b2ad-d026-4189-9101-b67a72053b09" />
+
+`./anchorsaway.c:1213:    a.gw = gw = GDrawCreateTopWindow(NULL,&pos,anchord_e_h,&a,&wattrs);`
+
+<img width="839" height="430" alt="image" src="https://github.com/user-attachments/assets/b7aca548-636b-438e-a8e5-4aa8696a05f8" />
 ```
 
 ✅`./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
