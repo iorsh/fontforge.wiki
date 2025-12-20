@@ -400,20 +400,56 @@ Unused ???
 
 <img width="666" height="385" alt="image" src="https://github.com/user-attachments/assets/ff5e255f-533c-47e0-a57b-cf9eaa563770" />
 
+`./combinations.c:1118:    kpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,kpd_e_h,&kpd,&wattrs);`
+
+<img width="383" height="647" alt="image" src="https://github.com/user-attachments/assets/06914592-aa35-45f6-8d3f-a2f0b034990b" />
+
+`./cvimportdlg.c:290:    gw = GDrawCreateTopWindow(NULL,&pos,impp_e_h,&done,&wattrs);`
+
+<img width="510" height="473" alt="image" src="https://github.com/user-attachments/assets/454d72da-2b52-4e15-8338-e68c402243b8" />
+
+`./cvimportdlg.c:819:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);`
+
+<img width="451" height="482" alt="image" src="https://github.com/user-attachments/assets/7a8803ff-c3d3-460c-9d2b-b712a5c936eb" />
+
+`./searchview.c:680:    sv->gw = gw = GDrawCreateTopWindow(NULL,&pos,sv_e_h,&sv->cv_srch,&wattrs);`
+
+<img width="752" height="502" alt="image" src="https://github.com/user-attachments/assets/cc53eba9-d24d-4faf-8f36-63d8d2881d52" />
+
+`./pluginui.c:100:    gw = GDrawCreateTopWindow(NULL, &pos, pluginfo_e_h, &done, &wattrs);`
+
+<img width="644" height="311" alt="image" src="https://github.com/user-attachments/assets/51ba1930-6959-4cb5-b2b3-7bbb9fa32e93" />
+
+`./pluginui.c:569:    d.gw = gw = GDrawCreateTopWindow(NULL, &pos, plug_e_h, &d, &wattrs);`
+
+<img width="569" height="756" alt="image" src="https://github.com/user-attachments/assets/0cf6a888-88cc-48af-b2e9-744eaa84a4a8" />
+
+`./groupsdlg.c:1185:    grp->gw = GDrawCreateTopWindow(NULL,&pos,displaygrp_e_h,grp,&wattrs);`
+
+<img width="373" height="883" alt="image" src="https://github.com/user-attachments/assets/43bfbdd5-eb91-4ae3-ad05-ab6b3167629b" />
+
+`./groupsdlg.c:1543:    grp.gw = GDrawCreateTopWindow(NULL,&pos,displaygrp_e_h,&grp,&wattrs);`
+
+<img width="373" height="608" alt="image" src="https://github.com/user-attachments/assets/bc5bb5e7-95cd-4526-8dde-013e636683aa" />
+
+`./effectsui.c:226:      od.gw = gw = GDrawCreateTopWindow(NULL,&pos,od_e_h,&od,&wattrs);`
+
+<img width="373" height="205" alt="image" src="https://github.com/user-attachments/assets/77475e23-1d99-4a15-aa2d-c0f798ca7736" />
+
+`./effectsui.c:418:      od.gw = gw = GDrawCreateTopWindow(NULL,&pos,od_e_h,&od,&wattrs);`
+
+<img width="281" height="283" alt="image" src="https://github.com/user-attachments/assets/c8c34b34-9c25-406d-a65f-8f2b01676b4f" />
+
 ```
-./combinations.c:1118:    kpd.gw = gw = GDrawCreateTopWindow(NULL,&pos,kpd_e_h,&kpd,&wattrs);
-./cvimportdlg.c:290:    gw = GDrawCreateTopWindow(NULL,&pos,impp_e_h,&done,&wattrs);
-./cvimportdlg.c:819:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&d,&wattrs);
-./searchview.c:680:    sv->gw = gw = GDrawCreateTopWindow(NULL,&pos,sv_e_h,&sv->cv_srch,&wattrs);
-./pluginui.c:100:    gw = GDrawCreateTopWindow(NULL, &pos, pluginfo_e_h, &done, &wattrs);
-./pluginui.c:569:    d.gw = gw = GDrawCreateTopWindow(NULL, &pos, plug_e_h, &d, &wattrs);
-./groupsdlg.c:1185:    grp->gw = GDrawCreateTopWindow(NULL,&pos,displaygrp_e_h,grp,&wattrs);
-./groupsdlg.c:1543:    grp.gw = GDrawCreateTopWindow(NULL,&pos,displaygrp_e_h,&grp,&wattrs);
-./effectsui.c:226:      od.gw = gw = GDrawCreateTopWindow(NULL,&pos,od_e_h,&od,&wattrs);
-./effectsui.c:418:      od.gw = gw = GDrawCreateTopWindow(NULL,&pos,od_e_h,&od,&wattrs);
 ./statemachine.c:539:    smd->editgw = gw = GDrawCreateTopWindow(NULL,&pos,smdedit_e_h,smd,&wattrs);
 ./statemachine.c:1363:    smd.gw = gw = GDrawCreateTopWindow(NULL,&pos,smd_e_h,&smd,&wattrs);
-./encodingui.c:141:    gw = GDrawCreateTopWindow(NULL,&pos,de_e_h,&done,&wattrs);
+```
+
+`./encodingui.c:141:    gw = GDrawCreateTopWindow(NULL,&pos,de_e_h,&done,&wattrs);`
+
+<img width="391" height="268" alt="image" src="https://github.com/user-attachments/assets/780326ef-98a6-4075-916f-37763cbfc402" />
+
+```
 ./fontinfo.c:5010:      gw = GDrawCreateTopWindow(NULL,&pos,mp_e_h,d,&wattrs);
 ./fontinfo.c:6417:      gw = GDrawCreateTopWindow(NULL,&pos,import_e_h,&done,&wattrs);
 ./fontinfo.c:7506:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,d,&wattrs);
