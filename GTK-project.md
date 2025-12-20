@@ -449,16 +449,45 @@ Unused ???
 
 <img width="391" height="268" alt="image" src="https://github.com/user-attachments/assets/780326ef-98a6-4075-916f-37763cbfc402" />
 
-```
-./fontinfo.c:5010:      gw = GDrawCreateTopWindow(NULL,&pos,mp_e_h,d,&wattrs);
-./fontinfo.c:6417:      gw = GDrawCreateTopWindow(NULL,&pos,import_e_h,&done,&wattrs);
-./fontinfo.c:7506:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,d,&wattrs);
-./basedlg.c:313:    b.gw = gw = GDrawCreateTopWindow(NULL,&pos,baselang_e_h,&b,&wattrs);
-./basedlg.c:739:    b.gw = gw = GDrawCreateTopWindow(NULL,&pos,base_e_h,&b,&wattrs);
-./charview.c:8591:      DATA.gw = gw = GDrawCreateTopWindow(NULL,&pos,getValueDialogData_e_h,&DATA,&wattrs);
-./charview.c:10038:    iosa.gw = GDrawCreateTopWindow(NULL,&pos,iosa_e_h,&iosa,&wattrs);
-./charview.c:12536:    cv->gw = gw = GDrawCreateTopWindow(NULL,&pos,cv_e_h,cv,&wattrs);
-./startui.c:884:        splashw = GDrawCreateTopWindow(NULL,&pos,request_e_h,NULL,&wattrs);
-./startui.c:889:        splashw = GDrawCreateTopWindow(NULL,&pos,splash_e_h,NULL,&wattrs);
-./transform.c:618:      td.gw = gw = GDrawCreateTopWindow(NULL,&pos,trans_e_h,&td,&wattrs);
-```
+`./fontinfo.c:5010:      gw = GDrawCreateTopWindow(NULL,&pos,mp_e_h,d,&wattrs);`
+
+<img width="265" height="787" alt="image" src="https://github.com/user-attachments/assets/667edecd-a217-47f4-856f-3043d88ab4f4" />
+
+`./fontinfo.c:6417:      gw = GDrawCreateTopWindow(NULL,&pos,import_e_h,&done,&wattrs);`
+
+<img width="499" height="556" alt="image" src="https://github.com/user-attachments/assets/207e8558-ffca-4fd2-8c1f-7f7c38e8a486" />
+
+`./fontinfo.c:7506:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,d,&wattrs);`
+
+<img width="1034" height="793" alt="image" src="https://github.com/user-attachments/assets/8d0c7465-3e6a-4afa-8bb4-c62801d1cfd8" />
+
+`./basedlg.c:313:    b.gw = gw = GDrawCreateTopWindow(NULL,&pos,baselang_e_h,&b,&wattrs);`
+
+<img width="558" height="553" alt="image" src="https://github.com/user-attachments/assets/577937be-8ada-4c64-9e7e-a672dba46a34" />
+
+`./basedlg.c:739:    b.gw = gw = GDrawCreateTopWindow(NULL,&pos,base_e_h,&b,&wattrs);`
+
+<img width="558" height="680" alt="image" src="https://github.com/user-attachments/assets/5054355e-dfbc-41ef-9447-fd42563f7b30" />
+
+`./charview.c:8591:      DATA.gw = gw = GDrawCreateTopWindow(NULL,&pos,getValueDialogData_e_h,&DATA,&wattrs);`
+
+<img width="459" height="242" alt="image" src="https://github.com/user-attachments/assets/42bf91a6-9e46-4dc3-ad40-34e1ecc56454" />
+
+`./charview.c:10038:    iosa.gw = GDrawCreateTopWindow(NULL,&pos,iosa_e_h,&iosa,&wattrs);`
+
+<img width="635" height="425" alt="image" src="https://github.com/user-attachments/assets/db0be7e2-cf97-4f7b-9690-92c143d820d0" />
+
+`./charview.c:12536:    cv->gw = gw = GDrawCreateTopWindow(NULL,&pos,cv_e_h,cv,&wattrs);`
+
+<img width="670" height="702" alt="image" src="https://github.com/user-attachments/assets/3c1b7885-4798-4382-8219-5d6fc46ac55d" />
+
+`./startui.c:884:        splashw = GDrawCreateTopWindow(NULL,&pos,request_e_h,NULL,&wattrs);`
+Invisible communication window
+
+`./startui.c:889:        splashw = GDrawCreateTopWindow(NULL,&pos,splash_e_h,NULL,&wattrs);`
+
+<img width="518" height="722" alt="image" src="https://github.com/user-attachments/assets/7f370b77-6be6-4548-a6dc-83e4bf353723" />
+
+`./transform.c:618:      td.gw = gw = GDrawCreateTopWindow(NULL,&pos,trans_e_h,&td,&wattrs);`
+
+<img width="518" height="545" alt="image" src="https://github.com/user-attachments/assets/3d68c00e-acd7-4f14-a0b6-6220eb1ec819" />
