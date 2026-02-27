@@ -66,7 +66,7 @@
 
 <img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/600b06c0-2364-448b-a4a6-920b16a195b3" />
 
-`./problems.c:3102:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);`
+✅ [fontforge/fontforge#5682](https://github.com/fontforge/fontforge/pull/5682) `./problems.c:3102:    gw = GDrawCreateTopWindow(NULL,&pos,e_h,&p,&wattrs);`
 
 <img width="400" height="603" alt="image" src="https://github.com/user-attachments/assets/edaef676-79ab-4ea6-a76f-008ccf80c719" />
 
@@ -368,7 +368,7 @@ Unused ???
 <img width="839" height="430" alt="image" src="https://github.com/user-attachments/assets/b7aca548-636b-438e-a8e5-4aa8696a05f8" />
 ```
 
-✅`./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
+✅ [fontforge/fontforge#5648](https://github.com/fontforge/fontforge/pull/5648) `./lookupui.c:1213:      gw = GDrawCreateTopWindow(NULL,&pos,langs_e_h,&done,&wattrs);`
 
 <img width="388" height="383" alt="image" src="https://github.com/user-attachments/assets/14dea25f-cb6b-467e-93c2-947f7d26a0b8" />
 
