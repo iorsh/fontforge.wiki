@@ -54,7 +54,7 @@
 
 <img width="607" height="252" alt="image" src="https://github.com/user-attachments/assets/60362044-8e0d-42c6-a97a-254ea5552169" />
 
-`./bitmapdlg.c:314:    bd.gw = GDrawCreateTopWindow(NULL,&pos,bd_e_h,&bd,&wattrs);`
+✅ [fontforge/fontforge#5708](https://github.com/fontforge/fontforge/pull/5708) `./bitmapdlg.c:314:    bd.gw = GDrawCreateTopWindow(NULL,&pos,bd_e_h,&bd,&wattrs);`
 
 <img width="450" height="504" alt="image" src="https://github.com/user-attachments/assets/78f6b514-9790-4f9d-b8eb-76b20e281156" />
 
