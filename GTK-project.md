@@ -335,7 +335,7 @@ Unused ???
 ./ttfinstrsui.c:1745:    mp.gw = gw = GDrawCreateTopWindow(NULL,&pos,mp_e_h,&mp,&wattrs);
 ```
 
-`./cvgetinfo.c:356:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);`
+✅`./cvgetinfo.c:356:      gi.gw = GDrawCreateTopWindow(NULL,&pos,gi_e_h,&gi,&wattrs);`
 
 <img width="422" height="641" alt="image" src="https://github.com/user-attachments/assets/fdd99ee2-4d5c-4616-b21f-7c2483ecfcdd" />
 
@@ -416,7 +416,7 @@ Unused ???
 
 <img width="752" height="502" alt="image" src="https://github.com/user-attachments/assets/cc53eba9-d24d-4faf-8f36-63d8d2881d52" />
 
-`./pluginui.c:100:    gw = GDrawCreateTopWindow(NULL, &pos, pluginfo_e_h, &done, &wattrs);`
+✅`./pluginui.c:100:    gw = GDrawCreateTopWindow(NULL, &pos, pluginfo_e_h, &done, &wattrs);`
 
 <img width="644" height="311" alt="image" src="https://github.com/user-attachments/assets/51ba1930-6959-4cb5-b2b3-7bbb9fa32e93" />
 
