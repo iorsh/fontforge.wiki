@@ -31,7 +31,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] rich text remove all formatting
 * [X] rich text decode escape sequences
 * [ ] rich text select applicable controls
-* [ ] harfbuzz
+* [X] harfbuzz
 * [ ] language + features
 * [ ] vertical text
 * [ ] glyph display scaling modes
