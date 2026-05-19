@@ -43,6 +43,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] CSS (including tooltips)
 * [ ] show glyph selection only
 * [ ] mouse scroll on the page to PgUp/PgDn
+* [ ] scale UI rich text, Ctrl+mouse scroll to change the scaling
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
