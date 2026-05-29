@@ -40,7 +40,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] rich text menu: undo/cut/copy/paste/save as/import/save random/save as image
 * [ ] refactor cairo printer pagination / page draw
 * [ ] Fix rendering of horizontal line
-* [ ] CSS (including tooltips)
+* [X] CSS (including tooltips)
 * [X] show glyph selection only
 * [ ] mouse scroll on the page to PgUp/PgDn
 * [ ] scale UI rich text, Ctrl+mouse scroll to change the scaling
