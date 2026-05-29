@@ -41,7 +41,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] refactor cairo printer pagination / page draw
 * [ ] Fix rendering of horizontal line
 * [ ] CSS (including tooltips)
-* [ ] show glyph selection only
+* [X] show glyph selection only
 * [ ] mouse scroll on the page to PgUp/PgDn
 * [ ] scale UI rich text, Ctrl+mouse scroll to change the scaling
 * [ ] auto adjust Windows registry
