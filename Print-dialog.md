@@ -42,7 +42,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] Fix rendering of horizontal line
 * [X] CSS (including tooltips)
 * [X] show glyph selection only
-* [ ] mouse scroll on the page to PgUp/PgDn
+* [X] mouse scroll on the page to PgUp/PgDn
 * [ ] scale UI rich text, Ctrl+mouse scroll to change the scaling
 * [ ] auto adjust Windows registry
 
