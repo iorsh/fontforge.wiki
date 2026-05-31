@@ -30,7 +30,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] rich text weight
 * [X] rich text remove all formatting
 * [X] rich text decode escape sequences
-* [X ] rich text select applicable controls
+* [X] rich text select applicable controls
 * [X] harfbuzz
 * [X] language + features
 * [ ] vertical text
