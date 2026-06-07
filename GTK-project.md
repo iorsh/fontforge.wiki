@@ -299,7 +299,7 @@ Unused ???
 
 <img width="407" height="261" alt="image" src="https://github.com/user-attachments/assets/59640726-bb52-41d6-b4e7-da1ab13cda08" />
 
-`./histograms.c:795:    hist.gw = gw = GDrawCreateTopWindow(NULL,&pos,hist_e_h,&hist,&wattrs);`
+✅ [fontforge/fontforge#5796](https://github.com/fontforge/fontforge/pull/5796)`./histograms.c:795:    hist.gw = gw = GDrawCreateTopWindow(NULL,&pos,hist_e_h,&hist,&wattrs);`
 
 <img width="411" height="488" alt="image" src="https://github.com/user-attachments/assets/409a8f25-0b71-43e0-b44f-ab891051a8b0" />
 
