@@ -47,6 +47,8 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] auto adjust Windows registry
 * [X] Fix rich-text popover in Windows
 * [X] Optimize Cairo printer activation
+* [ ] Remove legacy dialog
+* [ ] Set parent window
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
