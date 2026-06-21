@@ -45,7 +45,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] mouse scroll on the page to PgUp/PgDn
 * [X] scale UI rich text, Ctrl+mouse scroll to change the scaling
 * [ ] auto adjust Windows registry
-* [ ] Fix rich-text popover in Windows
+* [X] Fix rich-text popover in Windows
 * [ ] Optimize Cairo printer activation
 
 # Notes
