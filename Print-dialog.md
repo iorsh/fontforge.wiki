@@ -44,11 +44,11 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] show glyph selection only
 * [X] mouse scroll on the page to PgUp/PgDn
 * [X] scale UI rich text, Ctrl+mouse scroll to change the scaling
-* [ ] auto adjust Windows registry
+* [X] auto adjust Windows registry
 * [X] Fix rich-text popover in Windows
 * [X] Optimize Cairo printer activation
 * [ ] Remove legacy dialog
-* [ ] Set parent window
+* [X] Set parent window
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
