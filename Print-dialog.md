@@ -50,6 +50,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [ ] Remove legacy dialog
 * [X] Set parent window
 * [ ] Support in all views
+* [ ] Use legacy sample text
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
