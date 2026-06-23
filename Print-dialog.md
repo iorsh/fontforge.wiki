@@ -52,6 +52,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] Support in all views
 * [X] Use legacy sample text
 * [ ] Update documentation
+* [ ] Review TODOs
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
