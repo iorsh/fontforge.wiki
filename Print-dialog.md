@@ -47,7 +47,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] auto adjust Windows registry
 * [X] Fix rich-text popover in Windows
 * [X] Optimize Cairo printer activation
-* [ ] Remove legacy dialog
+* [X] Remove legacy dialog
 * [X] Set parent window
 * [X] Support in all views
 * [X] Use legacy sample text
