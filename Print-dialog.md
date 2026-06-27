@@ -51,7 +51,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] Set parent window
 * [X] Support in all views
 * [X] Use legacy sample text
-* [ ] Update documentation
+* [X] Update documentation
 * [ ] Review TODOs
 
 # Notes
