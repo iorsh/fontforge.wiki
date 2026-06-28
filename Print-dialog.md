@@ -4,7 +4,7 @@ Everything is measured in points (1/72 inch), scaled to selected paper size. Pre
 * AA (antialiasing) - remove. The smoothing techniques have advanced, there is ClearType. We can't really know how the font would look on different devices and systems, and there is no performance issue anymore. Just let Cairo and FreeType do their magic.
 * Format (pfb, otf, ttf etc) - remove. Pfb is dead, otf/ttf should be decided by outline format (2D or 3D splines). Replaced by "Rendering method".
 * Rendering method - consider adding selection [Cairo / FreeType without hinting / FreeType with hinting]. Does if affect resulting PDF?
-* Shaper - add dropdown
+* Shaper - driven by preference
 * Features, languages - keep for shaper
 * [Full font display / full page glyph / sample text] - add selection. Multisize glyphs irrelevant for scalable printing.
 * Size (pointsize) - mention points explicitly, applies to Full Font Display
@@ -52,7 +52,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] Support in all views
 * [X] Use legacy sample text
 * [X] Update documentation
-* [ ] Review TODOs
+* [X] Review TODOs
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
