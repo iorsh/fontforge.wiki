@@ -53,6 +53,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] Use legacy sample text
 * [X] Update documentation
 * [X] Review TODOs
+* [ ] Valgrind
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
