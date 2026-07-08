@@ -11,3 +11,7 @@
 * BVToolsSetCursor(): shift or ctrl + mouse wheel - magnify / minify
 * Magnify + windows key = minify
 * (pencil or line ) and windows key = eyedropper
+
+* BVMouseDown()- real action: RMB -> popup menu
+* pointer tool -> BCFlattenFloat()
+* pointer tool: change width / vwidth next to width / height lines (earlier only bitmap, not SC too)
