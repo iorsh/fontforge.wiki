@@ -2,6 +2,7 @@
 
 * [ ] Hide color picker tool for b/w bitmaps
 * [ ] Support change width / vwidth with cursor
+* [ ] Ctrl + mouse wheel for zooming
 
 # Mouse actions
 
