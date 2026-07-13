@@ -4,6 +4,7 @@
 * [ ] Support change width / vwidth with cursor
 * [ ] Ctrl + mouse wheel for zooming
 * [ ] Fix small scales when zooming-out
+* [ ] After selection made by pointer tool, cursor should be "all-scroll" or "move" over it 
 
 # Mouse actions
 
