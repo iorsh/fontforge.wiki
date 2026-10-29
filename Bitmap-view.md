@@ -5,6 +5,9 @@
 * [ ] Ctrl + mouse wheel for zooming
 * [ ] Fix small scales when zooming-out
 * [ ] After selection made by pointer tool, cursor should be "all-scroll" or "move" over it 
+* [ ] Persistent state (toolbar, palettes expanded/collapsed, layers states). Some are in invisible config
+* [ ] Session-persistent state is per open font generally
+* [ ] Fix RMB menu problems - tool cursor, tool start point
 
 # Mouse actions
 
