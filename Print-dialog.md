@@ -54,6 +54,7 @@ Shows font as expected to appear on screen. Glyph size driven by pixels.
 * [X] Update documentation
 * [X] Review TODOs
 * [ ] Valgrind
+* [ ] Wrong stack panel shown when opening Print dialog again
 
 # Notes
 Print UI documentation: https://fontforge.org/docs/ui/dialogs/display.html
